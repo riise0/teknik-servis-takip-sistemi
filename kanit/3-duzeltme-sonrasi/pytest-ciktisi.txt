@@ -1,0 +1,27 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\kutay\venvs\servis\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\kutay\OneDrive\Desktop\SE342 Final\teknik-servis
+plugins: anyio-4.16.0
+collecting ... collected 18 items
+
+tests/test_mevcut_islevler.py::test_tc01_talep_acma PASSED               [  5%]
+tests/test_mevcut_islevler.py::test_tc02_bos_marka PASSED                [ 11%]
+tests/test_mevcut_islevler.py::test_tc03_teknisyene_atama PASSED         [ 16%]
+tests/test_mevcut_islevler.py::test_tc04_teklif_tutari_siniri PASSED     [ 22%]
+tests/test_mevcut_islevler.py::test_tc05_kabulsuz_onarim PASSED          [ 27%]
+tests/test_mevcut_islevler.py::test_tc06_teklifi_reddetme PASSED         [ 33%]
+tests/test_mevcut_islevler.py::test_tc07_baska_musterinin_teklifi PASSED [ 38%]
+tests/test_mevcut_islevler.py::test_tc08_bastan_sona_surec PASSED        [ 44%]
+tests/test_raporlama.py::test_tc09_iki_olcut_birlikte PASSED             [ 50%]
+tests/test_raporlama.py::test_tc10_gun_sinirlari PASSED                  [ 55%]
+tests/test_raporlama.py::test_tc11_bos_sonuc PASSED                      [ 61%]
+tests/test_raporlama.py::test_tc12_ters_tarih_araligi PASSED             [ 66%]
+tests/test_raporlama.py::test_tc13_yeni_talep_raporda PASSED             [ 72%]
+tests/test_raporlama.py::test_tc14_rapor_yetkisi PASSED                  [ 77%]
+tests/test_raporlama.py::test_tc15_gecersiz_parametreler PASSED          [ 83%]
+tests/test_statik_bulgular.py::test_tc16_binlik_noktali_tutar PASSED     [ 88%]
+tests/test_statik_bulgular.py::test_tc17_on_bininci_talep PASSED         [ 94%]
+tests/test_statik_bulgular.py::test_tc18_nul_karakteri PASSED            [100%]
+
+============================= 18 passed in 17.86s =============================
