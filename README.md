@@ -10,8 +10,8 @@ teklifi verir. Müşteri kabul ederse onarım yapılıp cihaz teslim edilir, red
 **Yeni modül – filtreli raporlama (FR-09, FR-10):** Servis görevlisi talepleri açılma tarihi aralığı
 ve duruma göre birlikte filtreler; listeyi ve kayıt sayısını görür. Eşleşme yoksa 0 gösterilir.
 
-**Müşteri kaydı (FR-11):** Giriş sayfasındaki "Kayıt ol" bağlantısıyla yeni müşteri hesabı açılır. Görevli ve
-teknisyen hesapları dışarıdan açılamaz.
+**Müşteri kaydı (FR-11):** Müşteri giriş sayfasındaki "Kayıt ol" bağlantısıyla kendi hesabını oluşturur.
+Servis görevlisi ve teknisyen hesapları sistemde zaten kayıtlıdır.
 
 - Jira: https://kutaym17.atlassian.net/browse/SERVIS
 

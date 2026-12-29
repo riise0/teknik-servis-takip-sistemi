@@ -36,7 +36,7 @@ işlemleri, kargo, parola sıfırlama, e-posta doğrulama.
 | V-02 | Bir talebe aynı anda tek bir teknisyen atanır. |
 | V-03 | Her talep için tek bir fiyat teklifi hazırlanır; reddedilirse yeni teklif verilmez, talep kapanır. |
 | V-04 | Teklif tutarı Türk lirasıdır ve KDV dahildir. |
-| V-05 | Müşteri kendisi kayıt olur (FR-11). Servis görevlisi ve teknisyen hesapları güvenlik nedeniyle dışarıdan açılamaz, sistemde hazır gelir. |
+| V-05 | Servis görevlisi ve teknisyen hesapları sistemde zaten kayıtlıdır. Müşteri kendi hesabını oluşturup giriş yapar (FR-11). |
 | V-06 | Reddedilen talepte cihazın müşteriye iadesi sistemde ayrıca izlenmez. |
 | V-07 | Veritabanı iş kuralını (BR-01) ve alan kurallarını korur; durumların sırayla ilerlemesi (örneğin teklif reddedilince talebin kapanması) uygulama katmanında denetlenir (`app/servisler.py`). |
 | V-08 | Rapordaki tarih, talebin açılma tarihidir. Başlangıç ve bitiş günleri aralığa dahildir. |
