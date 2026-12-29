@@ -22,13 +22,13 @@ INSERT INTO musteriler (ad_soyad, eposta, telefon, parola_ozeti) VALUES
         'pbkdf2_sha256$200000$f554c06a2c622575d39a8927bfed458a$ee3c4648d477c5ad166e0217dbe209b1c090e0950e59a14a36de88dc00c9bc0e');   -- id 3
 
 INSERT INTO servis_gorevlileri (ad_soyad, eposta, parola_ozeti) VALUES
-    ('Zeynep Arslan', 'servisgorevlisi1@example.com',
+    ('Servis Görevlisi 1', 'servisgorevlisi1@example.com',
         'pbkdf2_sha256$200000$7a0c6043137c8efb709b41b344c19482$640b3bc21570257e6f1456359891362a0e17dabe912277aa7ce2821106c622d5'),   -- id 1
     ('Hakan Çelik',   'hakan.celik@example.com',
         'pbkdf2_sha256$200000$ad9579d9b42cd7935e206f095a371f97$53202cad298db7c57246ea1f140bec87fa4c61914d48e97185d63611b2bfd05f');   -- id 2
 
 INSERT INTO teknisyenler (ad_soyad, eposta, parola_ozeti) VALUES
-    ('Can Öztürk',  'teknisyen1@example.com',
+    ('Teknisyen 1',  'teknisyen1@example.com',
         'pbkdf2_sha256$200000$fa3dca14e448694bd594252cd8429485$764af0bb9b42107e50769241bd1db0041063c054fdde6f0082fac02c63b2e42b'),   -- id 1
     ('Burak Şahin', 'burak.sahin@example.com',
         'pbkdf2_sha256$200000$33fc3ae2933f59ce49efda30c5866d2a$9db2068022bb1399aa7171700015aafb412b68ebf501a99dc0f550f3880896b8'),   -- id 2
@@ -115,12 +115,12 @@ WHERE id = 1;
 
 -- Örnek verinin son durumu
 --   Talep           Durum               Teknisyen      Teklif
---   SRV-2026-0001   Teslim Edildi       Can Öztürk     Kabul Edildi
+--   SRV-2026-0001   Teslim Edildi       Teknisyen 1     Kabul Edildi
 --   SRV-2026-0002   Kapandı (Ret)       Burak Şahin    Reddedildi
---   SRV-2026-0003   Onarımda            Can Öztürk     Kabul Edildi
---   SRV-2026-0004   Teklif Verildi      Can Öztürk     Müşteri Bekleniyor
+--   SRV-2026-0003   Onarımda            Teknisyen 1     Kabul Edildi
+--   SRV-2026-0004   Teklif Verildi      Teknisyen 1     Müşteri Bekleniyor
 --   SRV-2026-0005   Teklif Verildi      Burak Şahin    Müşteri Bekleniyor
---   SRV-2026-0006   Atandı              Can Öztürk     (teklif yok)
+--   SRV-2026-0006   Atandı              Teknisyen 1     (teklif yok)
 --   SRV-2026-0007   Açıldı              (atanmadı)     (teklif yok)
 --   SRV-2026-0008   Onarım Tamamlandı   Deniz Aydın    Kabul Edildi
 --   SRV-2026-0009   Teklif Verildi      Deniz Aydın    Müşteri Bekleniyor

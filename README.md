@@ -34,6 +34,7 @@ copy .env.example .env
 
 Tarayıcıda http://127.0.0.1:8000 adresini açın. `kur.py` veritabanını oluşturur, `sql/schema.sql` ve
 `sql/seed.sql` dosyalarını çalıştırır; yeniden çalıştırılırsa veriler başlangıç hâline döner.
+`python kur.py --bos` örnek müşteri ve talepler olmadan, yalnızca `servisgorevlisi1` ve `teknisyen1` hesaplarıyla kurar.
 
 ## Demo kullanıcılar
 

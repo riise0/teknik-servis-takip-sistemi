@@ -7,8 +7,8 @@
       "TC-19-1-kayit.png",
       "TC-19-2-talep.png"
     ],
-    "sure_sn": 0.88,
-    "zaman": "29.12.2026 14:31:01"
+    "sure_sn": 0.96,
+    "zaman": "29.12.2026 14:34:16"
   },
   {
     "test_id": "TC-20",
@@ -18,8 +18,8 @@
       "TC-20-musteri.png",
       "TC-20-gorevli.png"
     ],
-    "sure_sn": 0.38,
-    "zaman": "29.12.2026 14:31:02"
+    "sure_sn": 0.45,
+    "zaman": "29.12.2026 14:34:17"
   },
   {
     "test_id": "TC-21",
@@ -30,8 +30,8 @@
       "TC-21-farkli-tekrar.png",
       "TC-21-8-karakter.png"
     ],
-    "sure_sn": 0.6,
-    "zaman": "29.12.2026 14:31:03"
+    "sure_sn": 0.75,
+    "zaman": "29.12.2026 14:34:18"
   },
   {
     "test_id": "TC-22",
@@ -40,8 +40,8 @@
     "kanit": [
       "TC-22.png"
     ],
-    "sure_sn": 0.24,
-    "zaman": "29.12.2026 14:31:03"
+    "sure_sn": 0.36,
+    "zaman": "29.12.2026 14:34:19"
   },
   {
     "test_id": "TC-23",
@@ -50,8 +50,8 @@
     "kanit": [
       "TC-23.png"
     ],
-    "sure_sn": 0.26,
-    "zaman": "29.12.2026 14:31:03"
+    "sure_sn": 0.16,
+    "zaman": "29.12.2026 14:34:19"
   },
   {
     "test_id": "TC-01",
@@ -60,8 +60,8 @@
     "kanit": [
       "TC-01.png"
     ],
-    "sure_sn": 0.42,
-    "zaman": "29.12.2026 14:31:04"
+    "sure_sn": 0.54,
+    "zaman": "29.12.2026 14:34:20"
   },
   {
     "test_id": "TC-02",
@@ -70,18 +70,18 @@
     "kanit": [
       "TC-02.png"
     ],
-    "sure_sn": 0.4,
-    "zaman": "29.12.2026 14:31:05"
+    "sure_sn": 0.63,
+    "zaman": "29.12.2026 14:34:21"
   },
   {
     "test_id": "TC-03",
     "sonuc": "PASS",
-    "gercek_sonuc": "Durum: Atandı; teknisyen_id: 2; atayan_gorevli_id: 1; atama zamanı: 2026-12-29 14:31:05.929639",
+    "gercek_sonuc": "Durum: Atandı; teknisyen_id: 2; atayan_gorevli_id: 1; atama zamanı: 2026-12-29 14:34:21.979190",
     "kanit": [
       "TC-03.png"
     ],
-    "sure_sn": 0.58,
-    "zaman": "29.12.2026 14:31:06"
+    "sure_sn": 0.49,
+    "zaman": "29.12.2026 14:34:22"
   },
   {
     "test_id": "TC-04",
@@ -91,8 +91,8 @@
       "TC-04-tutar-0.png",
       "TC-04-tutar-0.01.png"
     ],
-    "sure_sn": 0.71,
-    "zaman": "29.12.2026 14:31:07"
+    "sure_sn": 0.69,
+    "zaman": "29.12.2026 14:34:23"
   },
   {
     "test_id": "TC-05",
@@ -101,19 +101,19 @@
     "kanit": [
       "TC-05.png"
     ],
-    "sure_sn": 0.49,
-    "zaman": "29.12.2026 14:31:07"
+    "sure_sn": 0.58,
+    "zaman": "29.12.2026 14:34:23"
   },
   {
     "test_id": "TC-06",
     "sonuc": "PASS",
-    "gercek_sonuc": "Teklif: Reddedildi, talep: Kapandı (Ret), karar zamanı: 2026-12-29 14:31:08.366166; Onarım isteği: Bu işlem yalnızca \"Teklif Verildi\" durumundaki talep için yapılabilir (şu anki durum: \"Kapandı (Ret)\").",
+    "gercek_sonuc": "Teklif: Reddedildi, talep: Kapandı (Ret), karar zamanı: 2026-12-29 14:34:24.584458; Onarım isteği: Bu işlem yalnızca \"Teklif Verildi\" durumundaki talep için yapılabilir (şu anki durum: \"Kapandı (Ret)\").",
     "kanit": [
       "TC-06-ret.png",
       "TC-06-onarim-istegi.png"
     ],
-    "sure_sn": 0.9,
-    "zaman": "29.12.2026 14:31:08"
+    "sure_sn": 0.92,
+    "zaman": "29.12.2026 14:34:25"
   },
   {
     "test_id": "TC-07",
@@ -122,8 +122,8 @@
     "kanit": [
       "TC-07.png"
     ],
-    "sure_sn": 0.4,
-    "zaman": "29.12.2026 14:31:09"
+    "sure_sn": 0.48,
+    "zaman": "29.12.2026 14:34:25"
   },
   {
     "test_id": "TC-08",
@@ -132,8 +132,8 @@
     "kanit": [
       "TC-08.png"
     ],
-    "sure_sn": 2.84,
-    "zaman": "29.12.2026 14:31:12"
+    "sure_sn": 2.94,
+    "zaman": "29.12.2026 14:34:28"
   },
   {
     "test_id": "TC-09",
@@ -142,8 +142,8 @@
     "kanit": [
       "TC-09.png"
     ],
-    "sure_sn": 0.4,
-    "zaman": "29.12.2026 14:31:13"
+    "sure_sn": 0.41,
+    "zaman": "29.12.2026 14:34:29"
   },
   {
     "test_id": "TC-10",
@@ -153,7 +153,7 @@
       "TC-10.png"
     ],
     "sure_sn": 0.42,
-    "zaman": "29.12.2026 14:31:13"
+    "zaman": "29.12.2026 14:34:30"
   },
   {
     "test_id": "TC-11",
@@ -162,8 +162,8 @@
     "kanit": [
       "TC-11.png"
     ],
-    "sure_sn": 0.49,
-    "zaman": "29.12.2026 14:31:14"
+    "sure_sn": 0.4,
+    "zaman": "29.12.2026 14:34:31"
   },
   {
     "test_id": "TC-12",
@@ -172,8 +172,8 @@
     "kanit": [
       "TC-12.png"
     ],
-    "sure_sn": 0.36,
-    "zaman": "29.12.2026 14:31:15"
+    "sure_sn": 0.37,
+    "zaman": "29.12.2026 14:34:31"
   },
   {
     "test_id": "TC-13",
@@ -185,8 +185,8 @@
       "TC-13-3-atandiktan-sonra.png",
       "TC-13-4-atandi.png"
     ],
-    "sure_sn": 2.25,
-    "zaman": "29.12.2026 14:31:17"
+    "sure_sn": 2.5,
+    "zaman": "29.12.2026 14:34:34"
   },
   {
     "test_id": "TC-14",
@@ -195,8 +195,8 @@
     "kanit": [
       "TC-14.png"
     ],
-    "sure_sn": 0.26,
-    "zaman": "29.12.2026 14:31:18"
+    "sure_sn": 0.38,
+    "zaman": "29.12.2026 14:34:35"
   },
   {
     "test_id": "TC-15",
@@ -206,8 +206,8 @@
       "TC-15-tarih.png",
       "TC-15-durum.png"
     ],
-    "sure_sn": 0.48,
-    "zaman": "29.12.2026 14:31:18"
+    "sure_sn": 0.39,
+    "zaman": "29.12.2026 14:34:35"
   },
   {
     "test_id": "TC-16",
@@ -216,8 +216,8 @@
     "kanit": [
       "TC-16.png"
     ],
-    "sure_sn": 0.42,
-    "zaman": "29.12.2026 14:31:19"
+    "sure_sn": 0.45,
+    "zaman": "29.12.2026 14:34:36"
   },
   {
     "test_id": "TC-17",
@@ -228,7 +228,7 @@
       "TC-17-10001.png"
     ],
     "sure_sn": 0.62,
-    "zaman": "29.12.2026 14:31:20"
+    "zaman": "29.12.2026 14:34:37"
   },
   {
     "test_id": "TC-18",
@@ -237,7 +237,7 @@
     "kanit": [
       "TC-18.png"
     ],
-    "sure_sn": 0.42,
-    "zaman": "29.12.2026 14:31:20"
+    "sure_sn": 0.45,
+    "zaman": "29.12.2026 14:34:38"
   }
 ]

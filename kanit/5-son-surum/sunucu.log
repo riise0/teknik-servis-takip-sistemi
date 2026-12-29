@@ -1,224 +1,224 @@
-INFO:     Started server process [30044]
+INFO:     Started server process [10024]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.
 INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
-INFO:     127.0.0.1:54481 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54488 - "GET /kayit HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54488 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54488 - "GET /favicon.ico HTTP/1.1" 404 Not Found
-INFO:     127.0.0.1:54488 - "POST /kayit HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54488 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54488 - "POST /cikis HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54488 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54488 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54488 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54488 - "GET /talepler/yeni HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54488 - "POST /talepler/yeni HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54488 - "GET /talepler/10?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54499 - "GET /kayit HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54499 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54499 - "POST /kayit HTTP/1.1" 400 Bad Request
-INFO:     127.0.0.1:54499 - "GET /kayit HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54499 - "POST /kayit HTTP/1.1" 400 Bad Request
-INFO:     127.0.0.1:54506 - "GET /kayit HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54506 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54506 - "POST /kayit HTTP/1.1" 400 Bad Request
-INFO:     127.0.0.1:54506 - "GET /kayit HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54506 - "POST /kayit HTTP/1.1" 400 Bad Request
-INFO:     127.0.0.1:54506 - "GET /kayit HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54506 - "POST /kayit HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54506 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54516 - "POST /kayit HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54516 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54519 - "GET /rapor HTTP/1.1" 403 Forbidden
-INFO:     127.0.0.1:54519 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54524 - "POST /kayit HTTP/1.1" 400 Bad Request
-INFO:     127.0.0.1:54524 - "POST /kayit HTTP/1.1" 400 Bad Request
-INFO:     127.0.0.1:54530 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54530 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54530 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54530 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54530 - "GET /talepler/yeni HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54530 - "POST /talepler/yeni HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54530 - "GET /talepler/10?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54539 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54539 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54539 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54539 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54539 - "GET /talepler/yeni HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54539 - "POST /talepler/yeni HTTP/1.1" 400 Bad Request
-INFO:     127.0.0.1:54549 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54549 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54549 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54549 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54549 - "GET /talepler/7 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54549 - "POST /talepler/7/ata HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54549 - "GET /talepler/7?bilgi=Talep%20teknisyene%20atand%C4%B1. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54559 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54559 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54559 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54559 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54559 - "GET /talepler/6 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54559 - "POST /talepler/6/teklif HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54559 - "GET /talepler/6?hata=Tutar%20s%C4%B1f%C4%B1rdan%20b%C3%BCy%C3%BCk%20olmal%C4%B1d%C4%B1r. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54559 - "GET /talepler/6 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54559 - "POST /talepler/6/teklif HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54559 - "GET /talepler/6?bilgi=Fiyat%20teklifi%20g%C3%B6nderildi. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54573 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54573 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54573 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54573 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54573 - "GET /talepler/4 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54573 - "POST /talepler/4/onarim-baslat HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54573 - "GET /talepler/4?hata=Teklif%20kabul%20edilmeden%20onar%C4%B1m%20ba%C5%9Flayamaz. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54583 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54583 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54583 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54583 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54583 - "GET /talepler/4 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54583 - "POST /talepler/4/ret HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54583 - "GET /talepler/4?bilgi=Teklifi%20reddettiniz%2C%20talep%20kapand%C4%B1. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54583 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54583 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54583 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54593 - "POST /talepler/4/onarim-baslat HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54595 - "GET /talepler/4?hata=Bu%20i%C5%9Flem%20yaln%C4%B1zca%20%22Teklif%20Verildi%22%20durumundaki%20talep%20i%C3%A7in%20yap%C4%B1labilir%20%28%C5%9Fu%20anki%20durum%3A%20%22Kapand%C4%B1%20%28Ret%29%22%29. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54583 - "GET /talepler/4?hata=Bu%20i%C5%9Flem%20yaln%C4%B1zca%20%22Teklif%20Verildi%22%20durumundaki%20talep%20i%C3%A7in%20yap%C4%B1labilir%20%28%C5%9Fu%20anki%20durum%3A%20%22Kapand%C4%B1%20%28Ret%29%22%29. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54601 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54601 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54601 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54601 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54601 - "GET /talepler/4 HTTP/1.1" 404 Not Found
-INFO:     127.0.0.1:54606 - "POST /talepler/4/kabul HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54608 - "GET /talepler/4?hata=Talep%20bulunamad%C4%B1. HTTP/1.1" 404 Not Found
-INFO:     127.0.0.1:54613 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54613 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "GET /talepler/yeni HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "POST /talepler/yeni HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54613 - "GET /talepler/10?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54613 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "GET /talepler/10 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "POST /talepler/10/ata HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54613 - "GET /talepler/10?bilgi=Talep%20teknisyene%20atand%C4%B1. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54613 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "GET /talepler/10 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "POST /talepler/10/teklif HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54613 - "GET /talepler/10?bilgi=Fiyat%20teklifi%20g%C3%B6nderildi. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54613 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "GET /talepler/10 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "POST /talepler/10/kabul HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54613 - "GET /talepler/10?bilgi=Teklifi%20kabul%20ettiniz. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54613 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "GET /talepler/10 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "POST /talepler/10/onarim-baslat HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54613 - "GET /talepler/10?bilgi=Onar%C4%B1m%20ba%C5%9Flad%C4%B1. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54613 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "GET /talepler/10 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "POST /talepler/10/onarim-tamamla HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54613 - "GET /talepler/10?bilgi=Onar%C4%B1m%20tamamland%C4%B1. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54613 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "GET /talepler/10 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54613 - "POST /talepler/10/teslim HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54613 - "GET /talepler/10?bilgi=Cihaz%20teslim%20edildi. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54653 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54653 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54653 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54653 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54653 - "GET /rapor HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54653 - "GET /rapor?baslangic=2026-12-02&bitis=2026-12-03&durum=Teklif+Verildi HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54662 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54662 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54662 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54662 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54662 - "GET /rapor HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54662 - "GET /rapor?baslangic=2026-12-04&bitis=2026-12-04&durum= HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54670 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54670 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54670 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54670 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54670 - "GET /rapor HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54670 - "GET /rapor?baslangic=2026-12-01&bitis=2026-12-01&durum=A%C3%A7%C4%B1ld%C4%B1 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54678 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54678 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54678 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54678 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54678 - "GET /rapor HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54678 - "GET /rapor?baslangic=2026-12-05&bitis=2026-12-01&durum= HTTP/1.1" 400 Bad Request
-INFO:     127.0.0.1:54686 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54686 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /rapor HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /rapor?baslangic=2026-12-29&bitis=2026-12-29&durum=A%C3%A7%C4%B1ld%C4%B1 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54686 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /talepler/yeni HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "POST /talepler/yeni HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54686 - "GET /talepler/10?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54686 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /rapor HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /rapor?baslangic=2026-12-29&bitis=2026-12-29&durum=A%C3%A7%C4%B1ld%C4%B1 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /talepler/10 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "POST /talepler/10/ata HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54686 - "GET /talepler/10?bilgi=Talep%20teknisyene%20atand%C4%B1. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54686 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /rapor HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /rapor?baslangic=2026-12-29&bitis=2026-12-29&durum=A%C3%A7%C4%B1ld%C4%B1 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54686 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /rapor HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54686 - "GET /rapor?baslangic=2026-12-29&bitis=2026-12-29&durum=Atand%C4%B1 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54714 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54714 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54714 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54714 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54714 - "GET /rapor HTTP/1.1" 403 Forbidden
-INFO:     127.0.0.1:54720 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54720 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54720 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54720 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54720 - "GET /rapor?baslangic=2026-02-30 HTTP/1.1" 400 Bad Request
-INFO:     127.0.0.1:54720 - "GET /rapor?durum=Bilinmeyen HTTP/1.1" 400 Bad Request
-INFO:     127.0.0.1:54728 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54728 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54728 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54728 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54728 - "GET /talepler/6 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54728 - "POST /talepler/6/teklif HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54728 - "GET /talepler/6?bilgi=Fiyat%20teklifi%20g%C3%B6nderildi. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54739 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54739 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54739 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54739 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54739 - "GET /talepler/yeni HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54739 - "POST /talepler/yeni HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54739 - "GET /talepler/10000?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54739 - "GET /talepler/yeni HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54739 - "POST /talepler/yeni HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54739 - "GET /talepler/10001?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54749 - "GET /giris HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54749 - "GET /static/stil.css HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54749 - "POST /giris HTTP/1.1" 303 See Other
-INFO:     127.0.0.1:54749 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:54753 - "POST /talepler/yeni HTTP/1.1" 400 Bad Request
-INFO:     127.0.0.1:54753 - "POST /giris HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61556 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61563 - "GET /kayit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61563 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61563 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61563 - "POST /kayit HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61563 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61563 - "POST /cikis HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61563 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61563 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61563 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61563 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61563 - "POST /talepler/yeni HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61563 - "GET /talepler/10?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61575 - "GET /kayit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61575 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61575 - "POST /kayit HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61575 - "GET /kayit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61575 - "POST /kayit HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61582 - "GET /kayit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61582 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61582 - "POST /kayit HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61582 - "GET /kayit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61582 - "POST /kayit HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61582 - "GET /kayit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61582 - "POST /kayit HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61582 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61592 - "POST /kayit HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61592 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61595 - "GET /rapor HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:61595 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61600 - "POST /kayit HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61600 - "POST /kayit HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61606 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61606 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61606 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61606 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61606 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61606 - "POST /talepler/yeni HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61606 - "GET /talepler/10?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61615 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61615 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61615 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61615 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61615 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61615 - "POST /talepler/yeni HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61623 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61623 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61623 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61623 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61623 - "GET /talepler/7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61623 - "POST /talepler/7/ata HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61623 - "GET /talepler/7?bilgi=Talep%20teknisyene%20atand%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61634 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61634 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61634 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61634 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61634 - "GET /talepler/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61634 - "POST /talepler/6/teklif HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61634 - "GET /talepler/6?hata=Tutar%20s%C4%B1f%C4%B1rdan%20b%C3%BCy%C3%BCk%20olmal%C4%B1d%C4%B1r. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61634 - "GET /talepler/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61634 - "POST /talepler/6/teklif HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61634 - "GET /talepler/6?bilgi=Fiyat%20teklifi%20g%C3%B6nderildi. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61648 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61648 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61648 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61648 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61648 - "GET /talepler/4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61648 - "POST /talepler/4/onarim-baslat HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61648 - "GET /talepler/4?hata=Teklif%20kabul%20edilmeden%20onar%C4%B1m%20ba%C5%9Flayamaz. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61658 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61658 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61658 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61658 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61658 - "GET /talepler/4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61658 - "POST /talepler/4/ret HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61658 - "GET /talepler/4?bilgi=Teklifi%20reddettiniz%2C%20talep%20kapand%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61658 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61658 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61658 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61668 - "POST /talepler/4/onarim-baslat HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61670 - "GET /talepler/4?hata=Bu%20i%C5%9Flem%20yaln%C4%B1zca%20%22Teklif%20Verildi%22%20durumundaki%20talep%20i%C3%A7in%20yap%C4%B1labilir%20%28%C5%9Fu%20anki%20durum%3A%20%22Kapand%C4%B1%20%28Ret%29%22%29. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61658 - "GET /talepler/4?hata=Bu%20i%C5%9Flem%20yaln%C4%B1zca%20%22Teklif%20Verildi%22%20durumundaki%20talep%20i%C3%A7in%20yap%C4%B1labilir%20%28%C5%9Fu%20anki%20durum%3A%20%22Kapand%C4%B1%20%28Ret%29%22%29. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61676 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61676 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61676 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61676 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61676 - "GET /talepler/4 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61681 - "POST /talepler/4/kabul HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61683 - "GET /talepler/4?hata=Talep%20bulunamad%C4%B1. HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61688 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61688 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "POST /talepler/yeni HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61688 - "GET /talepler/10?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61688 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "POST /talepler/10/ata HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61688 - "GET /talepler/10?bilgi=Talep%20teknisyene%20atand%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61688 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "POST /talepler/10/teklif HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61688 - "GET /talepler/10?bilgi=Fiyat%20teklifi%20g%C3%B6nderildi. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61688 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "POST /talepler/10/kabul HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61688 - "GET /talepler/10?bilgi=Teklifi%20kabul%20ettiniz. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61688 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "POST /talepler/10/onarim-baslat HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61688 - "GET /talepler/10?bilgi=Onar%C4%B1m%20ba%C5%9Flad%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61688 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "POST /talepler/10/onarim-tamamla HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61688 - "GET /talepler/10?bilgi=Onar%C4%B1m%20tamamland%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61688 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61688 - "POST /talepler/10/teslim HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61688 - "GET /talepler/10?bilgi=Cihaz%20teslim%20edildi. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61728 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61728 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61728 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61728 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61728 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61728 - "GET /rapor?baslangic=2026-12-02&bitis=2026-12-03&durum=Teklif+Verildi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61737 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61737 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61737 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61737 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61737 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61737 - "GET /rapor?baslangic=2026-12-04&bitis=2026-12-04&durum= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61746 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61746 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61746 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61746 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61746 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61746 - "GET /rapor?baslangic=2026-12-01&bitis=2026-12-01&durum=A%C3%A7%C4%B1ld%C4%B1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61754 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61754 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61754 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61754 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61754 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61754 - "GET /rapor?baslangic=2026-12-05&bitis=2026-12-01&durum= HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61762 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61762 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /rapor?baslangic=2026-12-29&bitis=2026-12-29&durum=A%C3%A7%C4%B1ld%C4%B1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61762 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "POST /talepler/yeni HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61762 - "GET /talepler/10?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61762 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /rapor?baslangic=2026-12-29&bitis=2026-12-29&durum=A%C3%A7%C4%B1ld%C4%B1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "POST /talepler/10/ata HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61762 - "GET /talepler/10?bilgi=Talep%20teknisyene%20atand%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61762 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /rapor?baslangic=2026-12-29&bitis=2026-12-29&durum=A%C3%A7%C4%B1ld%C4%B1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61762 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61762 - "GET /rapor?baslangic=2026-12-29&bitis=2026-12-29&durum=Atand%C4%B1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61789 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61789 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61789 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61789 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61789 - "GET /rapor HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:61795 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61795 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61795 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61795 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61795 - "GET /rapor?baslangic=2026-02-30 HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61795 - "GET /rapor?durum=Bilinmeyen HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61803 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61803 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61803 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61803 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61803 - "GET /talepler/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61803 - "POST /talepler/6/teklif HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61803 - "GET /talepler/6?bilgi=Fiyat%20teklifi%20g%C3%B6nderildi. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52980 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52980 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52980 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:52980 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52980 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52980 - "POST /talepler/yeni HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:52980 - "GET /talepler/10000?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52980 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52980 - "POST /talepler/yeni HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:52980 - "GET /talepler/10001?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52991 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52991 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52991 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:52991 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52995 - "POST /talepler/yeni HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:52995 - "POST /giris HTTP/1.1" 401 Unauthorized

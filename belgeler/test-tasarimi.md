@@ -13,9 +13,9 @@ gerçek PostgreSQL üzerinde, Chrome tarayıcısıyla kullanır. Demo hesapları
 |---|---|---|---|---|---|---|
 | TC-01 | FR-01 | Normal | Ayşe Yılmaz (müşteri) girişli | Laptop, Acer, Aspire 5, SN-TEST-01, "Fan sesi yüksek" | Yeni talep → formu doldur → Talebi aç | Talep `SRV-<yıl>-0010` numarasıyla açılır, durumu "Açıldı" |
 | TC-02 | FR-01 | Negatif | Ayşe Yılmaz girişli | Marka: yalnızca boşluk; diğer alanlar dolu | Yeni talep → formu doldur → Talebi aç | "Marka boş bırakılamaz." mesajı; talep sayısı 9 kalır |
-| TC-03 | FR-02 | Normal | Zeynep Arslan (görevli) girişli; SRV-2026-0007 "Açıldı" | Teknisyen: Burak Şahin | Talebi aç → teknisyeni seç → Teknisyene ata | Durum "Atandı"; teknisyen Burak Şahin, atayan Zeynep Arslan, atama zamanı dolu |
-| TC-04 | FR-03 | Sınır değer, negatif | Can Öztürk (teknisyen) girişli; SRV-2026-0006 "Atandı" | Tutar: 0 ve ardından 0,01 | Talebi aç → notu ve 0 tutarını gir → Teklif ver; sonra 0,01 ile tekrarla | 0: "Tutar sıfırdan büyük olmalıdır.", durum "Atandı" kalır. 0,01: teklif kaydedilir, durum "Teklif Verildi", teklif "Müşteri Bekleniyor" |
-| TC-05 | FR-06, BR-01 | Negatif | Can Öztürk girişli; SRV-2026-0004 teklifi "Müşteri Bekleniyor" | – | Talebi aç → Onarımı başlat | "Teklif kabul edilmeden onarım başlayamaz." mesajı; durum "Teklif Verildi" kalır |
+| TC-03 | FR-02 | Normal | Servis Görevlisi 1 (görevli) girişli; SRV-2026-0007 "Açıldı" | Teknisyen: Burak Şahin | Talebi aç → teknisyeni seç → Teknisyene ata | Durum "Atandı"; teknisyen Burak Şahin, atayan Servis Görevlisi 1, atama zamanı dolu |
+| TC-04 | FR-03 | Sınır değer, negatif | Teknisyen 1 (teknisyen) girişli; SRV-2026-0006 "Atandı" | Tutar: 0 ve ardından 0,01 | Talebi aç → notu ve 0 tutarını gir → Teklif ver; sonra 0,01 ile tekrarla | 0: "Tutar sıfırdan büyük olmalıdır.", durum "Atandı" kalır. 0,01: teklif kaydedilir, durum "Teklif Verildi", teklif "Müşteri Bekleniyor" |
+| TC-05 | FR-06, BR-01 | Negatif | Teknisyen 1 girişli; SRV-2026-0004 teklifi "Müşteri Bekleniyor" | – | Talebi aç → Onarımı başlat | "Teklif kabul edilmeden onarım başlayamaz." mesajı; durum "Teklif Verildi" kalır |
 | TC-06 | FR-05, FR-06 | Normal, negatif | Mehmet Kaya (müşteri) girişli; SRV-2026-0004 teklifi bekliyor | – | Teklifi reddet; sonra teknisyen olarak onarım başlatma isteği gönder | Teklif "Reddedildi", talep "Kapandı (Ret)", karar zamanı dolu; onarım isteği reddedilir, durum değişmez |
 | TC-07 | FR-04 | Negatif (yetki) | Elif Demir (müşteri) girişli; SRV-2026-0004 Mehmet Kaya'nın | – | Başka müşterinin talebini aç; kabul isteği gönder | "Talep bulunamadı."; teklif "Müşteri Bekleniyor" kalır |
 | TC-08 | FR-01…FR-04, FR-06…FR-08 | Entegrasyon | Başlangıç verisi | Telefon, Nokia, G42, "Şarj olmuyor"; teklif 1250,50 | Müşteri talep açar → görevli atar → teknisyen teklif verir → müşteri kabul eder → teknisyen onarımı başlatır ve tamamlar → görevli teslim eder | Son durum "Teslim Edildi"; teklif "Kabul Edildi"; tutar 1250,50; atama, karar, tamamlanma ve teslim zamanları dolu |
@@ -27,7 +27,7 @@ Başlangıç verisinde açılma günleri: 1 Aralık (0001, 0002), 2 Aralık (000
 
 | Test ID | Gereksinim | Tür | Ön koşul | Test verisi | Adımlar | Beklenen sonuç |
 |---|---|---|---|---|---|---|
-| TC-09 | FR-09 (K1, K3) | Normal | Zeynep Arslan (görevli) girişli | 02.12.2026–03.12.2026, "Teklif Verildi" | Rapor → filtreyi gir → Filtrele | 2 kayıt: SRV-2026-0004 ve SRV-2026-0005 |
+| TC-09 | FR-09 (K1, K3) | Normal | Servis Görevlisi 1 (görevli) girişli | 02.12.2026–03.12.2026, "Teklif Verildi" | Rapor → filtreyi gir → Filtrele | 2 kayıt: SRV-2026-0004 ve SRV-2026-0005 |
 | TC-10 | FR-09 (K2, K4) | Sınır değer | Görevli girişli; 0007'nin açılma zamanı 04.12 23:59:59, 0008'inki 05.12 00:00:00 yapılır | 04.12.2026–04.12.2026, durum: hepsi | Rapor → filtreyi gir → Filtrele | 3 kayıt: 0006, 0007, 0009. 0008 listede yok |
 | TC-11 | FR-10 (K1) | Uç durum (boş sonuç) | Görevli girişli | 01.12.2026–01.12.2026, "Açıldı" | Rapor → filtreyi gir → Filtrele | Kayıt sayısı 0, "Filtreye uyan kayıt yok." |
 | TC-12 | FR-10 (K2) | Negatif | Görevli girişli | 05.12.2026–01.12.2026 | Rapor → filtreyi gir → Filtrele | "Başlangıç tarihi bitiş tarihinden sonra olamaz."; liste görünmez |
@@ -41,7 +41,7 @@ Statik incelemede bulunan B1, B2 ve B3 için, kod düzeltilmeden **önce** yazı
 
 | Test ID | Gereksinim | Tür | Ön koşul | Test verisi | Adımlar | Beklenen sonuç |
 |---|---|---|---|---|---|---|
-| TC-16 | FR-03 | Sınır değer (biçim) | Can Öztürk (teknisyen) girişli; SRV-2026-0006 "Atandı" | Tutar: `1.500` | Talebi aç → notu ve tutarı gir → Teklif ver | Teklif 1.500,00 TL olarak kaydedilir |
+| TC-16 | FR-03 | Sınır değer (biçim) | Teknisyen 1 (teknisyen) girişli; SRV-2026-0006 "Atandı" | Tutar: `1.500` | Talebi aç → notu ve tutarı gir → Teklif ver | Teklif 1.500,00 TL olarak kaydedilir |
 | TC-17 | FR-01 | Sınır değer | Ayşe Yılmaz girişli; talep sayacı 9999'a getirilir | İki yeni talep | Arka arkaya iki talep aç | Numaralar `SRV-<yıl>-10000` ve `SRV-<yıl>-10001`; ikisi de açılır |
 | TC-18 | FR-01 | Negatif | Ayşe Yılmaz girişli | Marka: `Acer` + NUL karakteri; giriş e-postası: `a` + NUL | İki isteği gönder | HTTP 500 yok; hata mesajı görünür, talep açılmaz |
 

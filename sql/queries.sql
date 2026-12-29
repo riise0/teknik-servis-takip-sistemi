@@ -5,7 +5,7 @@
 SET client_encoding = 'UTF8';
 
 -- Sorgu 1: Seçilen teknisyene atanmış açık servis talepleri
--- Seçilen teknisyen: Can Öztürk (e-posta adresiyle seçilir).
+-- Seçilen teknisyen: Teknisyen 1 (e-posta adresiyle seçilir).
 -- Açık talep: durumu "Teslim Edildi" ya da "Kapandı (Ret)" OLMAYAN talep.
 SELECT st.talep_no,
        m.ad_soyad                AS musteri,
