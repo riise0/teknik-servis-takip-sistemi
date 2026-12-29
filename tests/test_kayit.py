@@ -1,4 +1,4 @@
-"""TC-19 ... TC-22: müşteri kaydı (FR-11)."""
+"""TC-19 ... TC-23: müşteri kaydı (FR-11)."""
 from datetime import datetime
 
 MUSTERI_SAYISI = "SELECT count(*) AS n FROM musteriler"
@@ -79,3 +79,17 @@ def test_tc22_rol_secilemez(istemci, db):
     i.not_al(f"Kayıt: HTTP {kayit.status}; rapor: HTTP {rapor.status}, {i.mesaj()}; görevli sayısı: {gorevli}")
     assert kayit.status == 200 and rapor.status == 403
     assert musteri == 1 and gorevli == 2
+
+
+def test_tc23_turkce_harfli_eposta(istemci, db):
+    i = istemci
+    for ad, eposta in (("75 İ", "İ" * 75 + "@example.com"), ("Ş harfi", "AYŞE.YILMAZ@example.com")):
+        y = i.s.request.post("/kayit", form={
+            "ad_soyad": "Selin Koç", "eposta": eposta, "parola": "demo123456", "parola_tekrar": "demo123456"})
+        i.s.set_content(y.text())
+        i.not_al(f"{ad}: HTTP {y.status}, {i.mesaj()}")
+        assert y.status == 400 and i.mesaj() == "Geçerli bir e-posta adresi yazın."
+    i.kare()
+    sayi = db(MUSTERI_SAYISI)[0]["n"]
+    i.not_al(f"müşteri sayısı: {sayi}")
+    assert sayi == 3

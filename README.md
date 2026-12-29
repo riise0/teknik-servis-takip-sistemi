@@ -10,6 +10,9 @@ teklifi verir. Müşteri kabul ederse onarım yapılıp cihaz teslim edilir, red
 **Yeni modül – filtreli raporlama (FR-09, FR-10):** Servis görevlisi talepleri açılma tarihi aralığı
 ve duruma göre birlikte filtreler; listeyi ve kayıt sayısını görür. Eşleşme yoksa 0 gösterilir.
 
+**Müşteri kaydı (FR-11):** Giriş sayfasındaki "Kayıt ol" bağlantısıyla yeni müşteri hesabı açılır. Görevli ve
+teknisyen hesapları dışarıdan açılamaz.
+
 - Jira: https://kutaym17.atlassian.net/browse/SERVIS
 
 ## Kurulum
@@ -56,10 +59,10 @@ $env:TUR = "deneme"; .venv\Scripts\python -m pytest -v
 
 | Yer | İçerik |
 |---|---|
-| `app/servisler.py` | FR-01…FR-08 iş kuralları |
+| `app/servisler.py` | FR-01…FR-08 ve FR-11 iş kuralları |
 | `app/raporlar.py` | Yeni modül: filtreli raporlama |
 | `app/main.py`, `app/templates/` | Web sayfaları |
 | `sql/` | Veritabanı şeması, örnek veri, vizedeki iki sorgu |
 | `belgeler/` | Gereksinimler, diyagramlar, test tasarımı, statik inceleme |
-| `tests/` | TC-01…TC-18 otomatik testleri ve NFR ölçümü |
+| `tests/` | TC-01…TC-23 otomatik testleri ve NFR ölçümü |
 | `kanit/` | Test sonuçları ve ekran görüntüleri |

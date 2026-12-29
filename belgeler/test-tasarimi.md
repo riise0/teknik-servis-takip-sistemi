@@ -55,6 +55,9 @@ Kayıt ekranı yazılmadan **önce** tasarlanmıştır.
 | TC-20 | FR-11 (K2) | Negatif | Oturum kapalı | AYSE.YILMAZ@example.com (müşteri), zeynep.arslan@example.com (görevli) | İki e-postayla ayrı ayrı kayıt olmayı dene | İkisinde de "Bu e-posta adresi zaten kayıtlı."; müşteri sayısı 3 kalır |
 | TC-21 | FR-11 (K3) | Sınır değer, negatif | Oturum kapalı | 7 karakterlik parola; 8 karakterlik ama tekrarı farklı parola; 8 karakterlik parola | Üç parolayla sırayla kayıt olmayı dene | İlk ikisi hata mesajı verir, müşteri sayısı 3 kalır; 8 karakterlik parola kabul edilir |
 | TC-22 | FR-11 (K4) | Negatif (yetki) | Oturum kapalı | Kayıt isteğine eklenmiş `rol=gorevli` alanı | İsteği gönder → `/rapor` adresini aç | Hesap müşteri olarak açılır; rapor HTTP 403 verir; görevli sayısı değişmez |
+| TC-23 | FR-11 (K2) | Sınır değer, negatif | Oturum kapalı | 75 adet "İ" + `@example.com`; `AYŞE.YILMAZ@example.com` | İki e-postayla kayıt isteği gönder | İkisinde de "Geçerli bir e-posta adresi yazın."; HTTP 500 yok, müşteri sayısı 3 kalır |
+
+TC-23, statik incelemede bulunan B9 için eklenmiştir.
 
 ## 5. Regresyon
 
@@ -69,7 +72,7 @@ Beklenen: 18 testin de PASS kalması.
 | Tür | Testler |
 |---|---|
 | Normal | TC-01, TC-03, TC-06, TC-09 |
-| Negatif / geçersiz girdi | TC-02, TC-04, TC-05, TC-06, TC-07, TC-12, TC-14, TC-15, TC-18, TC-20, TC-21, TC-22 |
-| Sınır değer / uç durum | TC-04, TC-10, TC-11, TC-16, TC-17, TC-21 |
+| Negatif / geçersiz girdi | TC-02, TC-04, TC-05, TC-06, TC-07, TC-12, TC-14, TC-15, TC-18, TC-20, TC-21, TC-22, TC-23 |
+| Sınır değer / uç durum | TC-04, TC-10, TC-11, TC-16, TC-17, TC-21, TC-23 |
 | Entegrasyon | TC-08, TC-13, TC-19 |
 | Regresyon | TC-01…TC-08 (modülden sonra ve düzeltmelerden sonra), TC-01…TC-18 (kayıt ekranından sonra) |

@@ -36,4 +36,20 @@ Satır numaraları incelenen commit'e aittir.
 | B7 | Düşük | `queries.sql` başlığında eski veritabanı adı yazıyor; seri numarası kuralı gereksinim belgesinde yok. | Düzeltildi (V-10) |
 | B8 | Düşük | Bilgi mesajı adres çubuğundan geliyor; hazırlanmış bir bağlantı sayfada sahte mesaj gösterebilir (kod çalıştıramaz). | Açık risk |
 
+## Ek inceleme: müşteri kaydı (FR-11)
+
+29.12.2026, 14:20–14:21; commit `54f9483`. Aynı yöntem, yine kodu ilk kez gören bağımsız bir LLM inceleyicisiyle,
+kayıt kodu **hiç çalıştırılmadan** yapıldı. Ruff temiz; Bandit'in ikinci B608 uyarısı da aynı yanlış alarmdır.
+
+| No | Kontrol maddesi | İncelenen yer | Sonuç |
+|---|---|---|---|
+| S-09 | Kayıt, FR-11 kabul kriterlerini karşılıyor mu? | `app/servisler.py` 55–82, `app/guvenlik.py` 9–13 | K1, K3, K4, K5 uygun. **Bulgu B9** |
+| S-10 | Kayıt formunda geçersiz metin uygulamayı çökertebilir mi? | `app/servisler.py` 46, 58, 72 | **Bulgu B9, B10** |
+| S-11 | Rol yükseltme, parola sızıntısı, aynı anda iki kayıt | `app/main.py` 97–114, `sql/schema.sql` 18 | **Uygun.** Rol sabit, parola forma geri yazılmıyor, e-posta veritabanında UNIQUE |
+
+| No | Önem | Bulgu ve etkisi | Karar |
+|---|---|---|---|
+| B9 | Orta | "İ" harfi küçültülünce iki karaktere dönüşüyor: 75 "İ" içeren e-posta 150 karakter sınırını aşıp HTTP 500 verir; `ALİ@…` ile `ali@…` ayrı hesap olabilir. | Testten önce düzeltildi (SERVIS-53), **TC-23** ile doğrulandı |
+| B10 | Düşük | UTF-8'e çevrilemeyen karakter içeren parola HTTP 500 verebilir. | Testten önce düzeltildi (SERVIS-53) |
+
 Kararlar, incelemeden sonra yapılan düzeltme ve yeniden test (13:46) sonuçlarına göre güncellenmiştir.
