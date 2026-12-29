@@ -12,20 +12,21 @@ süreci tek bir sistemde izlemek.
 
 | Aktör | Rolü |
 |---|---|
-| Müşteri | Servis talebi açar, fiyat teklifini kabul eder ya da reddeder. |
+| Müşteri | Sisteme kayıt olur, servis talebi açar, fiyat teklifini kabul eder ya da reddeder. |
 | Servis görevlisi | Talebi teknisyene atar, onarılan cihazı müşteriye teslim eder, talepleri filtreleyip raporlar. |
 | Teknisyen | Cihazı inceler, fiyat teklifi hazırlar, onarımı yapar. |
 
 ## 3. Kapsam
 
 **Kapsam içi:** servis talebi açma, teknisyene atama, inceleme ve fiyat teklifi, müşterinin teklif
-kararı, onarım, teslim, **filtreli raporlama (final modülü)**, web arayüzü ve kullanıcı girişi.
+kararı, onarım, teslim, **filtreli raporlama (final modülü)**, web arayüzü, kullanıcı girişi ve
+**müşteri kaydı**.
 
 **Kapsam dışı (sistem bunları yapmaz):** ödeme alma, yedek parça ve stok takibi, garanti
-işlemleri, kargo.
+işlemleri, kargo, parola sıfırlama, e-posta doğrulama.
 
 **Finalde eklenenler:** web uygulaması, e-posta ve parola ile giriş, filtreli raporlama modülü
-(FR-09, FR-10).
+(FR-09, FR-10), müşteri kaydı (FR-11).
 
 ## 4. Varsayımlar
 
@@ -35,7 +36,7 @@ işlemleri, kargo.
 | V-02 | Bir talebe aynı anda tek bir teknisyen atanır. |
 | V-03 | Her talep için tek bir fiyat teklifi hazırlanır; reddedilirse yeni teklif verilmez, talep kapanır. |
 | V-04 | Teklif tutarı Türk lirasıdır ve KDV dahildir. |
-| V-05 | Müşteri, servis görevlisi ve teknisyen sistemde kayıtlı kullanıcılardır; kayıt işlemi kapsam dışıdır. |
+| V-05 | Müşteri kendisi kayıt olur (FR-11). Servis görevlisi ve teknisyen hesapları güvenlik nedeniyle dışarıdan açılamaz, sistemde hazır gelir. |
 | V-06 | Reddedilen talepte cihazın müşteriye iadesi sistemde ayrıca izlenmez. |
 | V-07 | Veritabanı iş kuralını (BR-01) ve alan kurallarını korur; durumların sırayla ilerlemesi (örneğin teklif reddedilince talebin kapanması) uygulama katmanında denetlenir (`app/servisler.py`). |
 | V-08 | Rapordaki tarih, talebin açılma tarihidir. Başlangıç ve bitiş günleri aralığa dahildir. |
@@ -83,6 +84,20 @@ Teklif reddedilirse: Teklif Verildi → Kapandı (Ret).
 | FR-10 / K1 | Eşleşme yoksa "Filtreye uyan kayıt yok." mesajı ve 0 görünür. |
 | FR-10 / K2 | Başlangıç bitişten sonraysa "Başlangıç tarihi bitiş tarihinden sonra olamaz." mesajı görünür, liste görünmez. |
 | FR-10 / K3 | Geçersiz tarih ya da tanımsız durum gönderilirse uygulama çökmez, hata mesajı gösterir. |
+
+### Müşteri kaydı
+
+| No | Gereksinim |
+|---|---|
+| FR-11 | Müşteri; ad soyad, e-posta, isteğe bağlı telefon ve parola girerek kayıt olur. Sistem yeni kullanıcıyı müşteri rolüyle oluşturur ve oturumunu açar. |
+
+| No | Kriter |
+|---|---|
+| FR-11 / K1 | Geçerli bilgilerle kayıt olan müşterinin oturumu açılır; sonra aynı e-posta ve parolayla giriş yapıp talep açabilir. |
+| FR-11 / K2 | Herhangi bir rolde kayıtlı e-posta yeniden kullanılamaz (büyük-küçük harf fark etmez): "Bu e-posta adresi zaten kayıtlı." |
+| FR-11 / K3 | Parola en az 8 karakterdir ve iki kez aynı yazılmalıdır; değilse hata mesajı görünür, kayıt oluşmaz. |
+| FR-11 / K4 | Kayıt ekranından yalnızca müşteri hesabı açılabilir. |
+| FR-11 / K5 | Parola veritabanında açık hâliyle değil, özet olarak saklanır. |
 
 ## 7. İşlevsel olmayan gereksinimler
 

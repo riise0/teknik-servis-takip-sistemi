@@ -45,17 +45,31 @@ Statik incelemede bulunan B1, B2 ve B3 için, kod düzeltilmeden **önce** yazı
 | TC-17 | FR-01 | Sınır değer | Ayşe Yılmaz girişli; talep sayacı 9999'a getirilir | İki yeni talep | Arka arkaya iki talep aç | Numaralar `SRV-<yıl>-10000` ve `SRV-<yıl>-10001`; ikisi de açılır |
 | TC-18 | FR-01 | Negatif | Ayşe Yılmaz girişli | Marka: `Acer` + NUL karakteri; giriş e-postası: `a` + NUL | İki isteği gönder | HTTP 500 yok; hata mesajı görünür, talep açılmaz |
 
-## 4. Regresyon
+## 4. Müşteri kaydı
+
+Kayıt ekranı yazılmadan **önce** tasarlanmıştır.
+
+| Test ID | Gereksinim | Tür | Ön koşul | Test verisi | Adımlar | Beklenen sonuç |
+|---|---|---|---|---|---|---|
+| TC-19 | FR-11 (K1, K5), FR-01 | Entegrasyon | Oturum kapalı | Selin Koç, selin.koc@example.com, 0555 000 00 01, 10 karakterlik parola | Kayıt ol → çıkış yap → aynı bilgilerle giriş yap → talep aç | Oturum müşteri olarak açılır; giriş başarılı; talep SRV-<yıl>-0010 açılır; parola veritabanında özet olarak durur |
+| TC-20 | FR-11 (K2) | Negatif | Oturum kapalı | AYSE.YILMAZ@example.com (müşteri), zeynep.arslan@example.com (görevli) | İki e-postayla ayrı ayrı kayıt olmayı dene | İkisinde de "Bu e-posta adresi zaten kayıtlı."; müşteri sayısı 3 kalır |
+| TC-21 | FR-11 (K3) | Sınır değer, negatif | Oturum kapalı | 7 karakterlik parola; 8 karakterlik ama tekrarı farklı parola; 8 karakterlik parola | Üç parolayla sırayla kayıt olmayı dene | İlk ikisi hata mesajı verir, müşteri sayısı 3 kalır; 8 karakterlik parola kabul edilir |
+| TC-22 | FR-11 (K4) | Negatif (yetki) | Oturum kapalı | Kayıt isteğine eklenmiş `rol=gorevli` alanı | İsteği gönder → `/rapor` adresini aç | Hesap müşteri olarak açılır; rapor HTTP 403 verir; görevli sayısı değişmez |
+
+## 5. Regresyon
 
 TC-01…TC-08, modül eklendikten sonra ve hatalar düzeltildikten sonra aynı test koduyla, aynı başlangıç verisiyle yeniden çalıştırılır.
 Beklenen: modülden önceki sonuçların aynısı.
 
-## 5. Kapsanan test türleri
+Kayıt ekranı eklendikten sonra TC-01…TC-18 aynı biçimde yeniden çalıştırılır.
+Beklenen: 18 testin de PASS kalması.
+
+## 6. Kapsanan test türleri
 
 | Tür | Testler |
 |---|---|
 | Normal | TC-01, TC-03, TC-06, TC-09 |
-| Negatif / geçersiz girdi | TC-02, TC-04, TC-05, TC-06, TC-07, TC-12, TC-14, TC-15, TC-18 |
-| Sınır değer / uç durum | TC-04, TC-10, TC-11, TC-16, TC-17 |
-| Entegrasyon | TC-08, TC-13 |
-| Regresyon | TC-01…TC-08 (ikinci ve üçüncü çalıştırma) |
+| Negatif / geçersiz girdi | TC-02, TC-04, TC-05, TC-06, TC-07, TC-12, TC-14, TC-15, TC-18, TC-20, TC-21, TC-22 |
+| Sınır değer / uç durum | TC-04, TC-10, TC-11, TC-16, TC-17, TC-21 |
+| Entegrasyon | TC-08, TC-13, TC-19 |
+| Regresyon | TC-01…TC-08 (modülden sonra ve düzeltmelerden sonra), TC-01…TC-18 (kayıt ekranından sonra) |
