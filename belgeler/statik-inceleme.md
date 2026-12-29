@@ -27,11 +27,13 @@ Satır numaraları incelenen commit'e aittir.
 
 | No | Önem | Bulgu ve etkisi | Karar |
 |---|---|---|---|
-| B1 | Yüksek | `lpad(id, 4)` dört haneden uzun numarayı keser: 10000. ve 10001. talep aynı numarayı (`SRV-2026-1000`) alır, kayıt hata verir ve talep açılamaz. | Dinamik testle doğrulanacak: **TC-17** |
-| B2 | Yüksek | Virgül noktaya çevrildiği için "1.500" yazımı 1,50 TL olarak kaydedilir. Arayüz tutarları "1.500,00 TL" biçiminde gösterdiğinden bu yazım çok olasıdır; talep başına tek teklif olduğu için (V-03) sonradan düzeltilemez. | Dinamik testle doğrulanacak: **TC-16** |
-| B3 | Orta | NUL karakteri (`%00`) içeren metin veritabanı sürücüsünde yakalanmayan hataya, yani HTTP 500'e yol açar; giriş formu da etkilenir. | Dinamik testle doğrulanacak: **TC-18** |
+| B1 | Yüksek | `lpad(id, 4)` dört haneden uzun numarayı keser: 10000. ve 10001. talep aynı numarayı (`SRV-2026-1000`) alır, kayıt hata verir ve talep açılamaz. | TC-17 ile doğrulandı, düzeltildi: **SERVIS-49** |
+| B2 | Yüksek | Virgül noktaya çevrildiği için "1.500" yazımı 1,50 TL olarak kaydedilir. Arayüz tutarları "1.500,00 TL" biçiminde gösterdiğinden bu yazım çok olasıdır; talep başına tek teklif olduğu için (V-03) sonradan düzeltilemez. | TC-16 ile doğrulandı, düzeltildi: **SERVIS-48** |
+| B3 | Orta | NUL karakteri (`%00`) içeren metin veritabanı sürücüsünde yakalanmayan hataya, yani HTTP 500'e yol açar; giriş formu da etkilenir. | TC-18 ile doğrulandı, düzeltildi: **SERVIS-50** |
 | B4 | Orta | Yeni bir seri numarasıyla aynı anda iki talep açılırsa ikincisi HTTP 500 alabilir. Veri bozulmaz. | Açık risk |
-| B5 | Orta | Kayıtlı seri numarası farklı marka ve modelle girilirse kayıtlı cihaz kullanılır, kullanıcı uyarılmaz. | Açık risk |
-| B6 | Düşük | `/openapi.json` oturumsuz açılabiliyor. | Düzeltilecek |
-| B7 | Düşük | `queries.sql` başlığında eski veritabanı adı yazıyor; seri numarası kuralı gereksinim belgesinde yok. | Düzeltilecek |
+| B5 | Orta | Kayıtlı seri numarası farklı marka ve modelle girilirse kayıtlı cihaz kullanılır, kullanıcı uyarılmaz. | Uygulamada doğrulandı, düzeltilmedi. Açık hata: **SERVIS-51** |
+| B6 | Düşük | `/openapi.json` oturumsuz açılabiliyor. | Düzeltildi |
+| B7 | Düşük | `queries.sql` başlığında eski veritabanı adı yazıyor; seri numarası kuralı gereksinim belgesinde yok. | Düzeltildi (V-10) |
 | B8 | Düşük | Bilgi mesajı adres çubuğundan geliyor; hazırlanmış bir bağlantı sayfada sahte mesaj gösterebilir (kod çalıştıramaz). | Açık risk |
+
+Kararlar, incelemeden sonra yapılan düzeltme ve yeniden test (13:46) sonuçlarına göre güncellenmiştir.

@@ -47,7 +47,7 @@ Statik incelemede bulunan B1, B2 ve B3 için, kod düzeltilmeden **önce** yazı
 
 ## 4. Regresyon
 
-TC-01…TC-08, modül eklendikten sonra aynı kodla, aynı başlangıç verisiyle yeniden çalıştırılır.
+TC-01…TC-08, modül eklendikten sonra ve hatalar düzeltildikten sonra aynı test koduyla, aynı başlangıç verisiyle yeniden çalıştırılır.
 Beklenen: modülden önceki sonuçların aynısı.
 
 ## 5. Kapsanan test türleri
@@ -58,4 +58,4 @@ Beklenen: modülden önceki sonuçların aynısı.
 | Negatif / geçersiz girdi | TC-02, TC-04, TC-05, TC-06, TC-07, TC-12, TC-14, TC-15, TC-18 |
 | Sınır değer / uç durum | TC-04, TC-10, TC-11, TC-16, TC-17 |
 | Entegrasyon | TC-08, TC-13 |
-| Regresyon | TC-01…TC-08 (ikinci çalıştırma) |
+| Regresyon | TC-01…TC-08 (ikinci ve üçüncü çalıştırma) |
