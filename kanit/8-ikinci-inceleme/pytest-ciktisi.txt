@@ -1,0 +1,23 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\kutay\venvs\servis\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\kutay\OneDrive\Desktop\SE342 Final\teknik-servis
+plugins: anyio-4.16.0
+collecting ... collected 26 items / 24 deselected / 2 selected
+
+tests/test_ikinci_inceleme.py::test_tc25_baska_cihazin_seri_numarasi FAILED [ 50%]
+tests/test_ikinci_inceleme.py::test_tc26_sifirla_baslayan_tutar FAILED   [100%]
+
+================================== FAILURES ===================================
+E   AssertionError: assert 'Servis talebiniz açıldı.' == 'Bu seri numa...ThinkPad E14.'
+      
+      - Bu seri numarası başka bir cihaza kayıtlı: Lenovo ThinkPad E14.
+      + Servis talebiniz açıldı.
+C:\Users\kutay\OneDrive\Desktop\SE342 Final\teknik-servis\tests\test_ikinci_inceleme.py:19: AssertionError: assert 'Servis talebiniz açıldı.' == 'Bu seri numa...ThinkPad E14.'
+E   AssertionError: assert Decimal('500.00') == Decimal('0.50')
+     +  where Decimal('0.50') = Decimal('0.50')
+C:\Users\kutay\OneDrive\Desktop\SE342 Final\teknik-servis\tests\test_ikinci_inceleme.py:34: AssertionError: assert Decimal('500.00') == Decimal('0.50')
+=========================== short test summary info ===========================
+FAILED tests/test_ikinci_inceleme.py::test_tc25_baska_cihazin_seri_numarasi
+FAILED tests/test_ikinci_inceleme.py::test_tc26_sifirla_baslayan_tutar - Asse...
+====================== 2 failed, 24 deselected in 4.12s =======================

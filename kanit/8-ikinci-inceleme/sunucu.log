@@ -1,0 +1,20 @@
+INFO:     Started server process [15960]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:65263 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65270 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65270 - "GET /static/stil.css?v=2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65270 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65270 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:65270 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65270 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65270 - "POST /talepler/yeni HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:65270 - "GET /talepler/10?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65284 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65284 - "GET /static/stil.css?v=2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65284 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:65284 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65284 - "GET /talepler/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65284 - "POST /talepler/6/teklif HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:65284 - "GET /talepler/6?bilgi=Fiyat%20teklifi%20g%C3%B6nderildi. HTTP/1.1" 200 OK
