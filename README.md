@@ -13,6 +13,7 @@ ve duruma göre birlikte filtreler; listeyi ve kayıt sayısını görür. Eşle
 **Müşteri kaydı (FR-11):** Müşteri giriş sayfasındaki "Kayıt ol" bağlantısıyla kendi hesabını oluşturur.
 Servis görevlisi ve teknisyen hesapları sistemde zaten kayıtlıdır.
 
+- Tanıtım videosu: https://youtu.be/2LqBlWqFQbQ
 - Jira: https://kutaym17.atlassian.net/browse/SERVIS
 
 ## Kurulum
