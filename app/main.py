@@ -51,6 +51,11 @@ def kullanici_al(request: Request, *roller):
     k = request.session.get("kullanici")
     if not k:
         raise GirisGerekli
+    with baglanti() as conn:
+        gecerli = servisler.oturum_gecerli_mi(conn, k)
+    if not gecerli:
+        request.session.clear()
+        raise GirisGerekli
     if roller and k["rol"] not in roller:
         raise YetkiYok
     return k

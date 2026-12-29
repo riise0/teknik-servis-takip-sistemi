@@ -53,8 +53,16 @@ def giris_yap(conn, eposta: str, parola: str):
             (eposta.strip().lower(),),
         ).fetchone()
         if k and parola_dogru_mu(parola, k["parola_ozeti"]):
-            return {"id": k["id"], "ad_soyad": k["ad_soyad"], "rol": rol}
+            return {"id": k["id"], "ad_soyad": k["ad_soyad"], "eposta": eposta.strip().lower(), "rol": rol}
     return None
+
+
+def oturum_gecerli_mi(conn, k) -> bool:
+    """Oturumdaki hesap hâlâ var mı? Silinmiş hesabın açık oturumu kullanılamaz (SERVIS-54)."""
+    return conn.execute(
+        f"SELECT 1 FROM {ROL_TABLOLARI[k['rol']]} WHERE id = %s AND eposta = %s AND ad_soyad = %s",
+        (k["id"], k.get("eposta"), k["ad_soyad"]),
+    ).fetchone() is not None
 
 
 def musteri_kaydet(conn, ad_soyad: str, eposta: str, telefon: str, parola: str, parola_tekrar: str):
@@ -86,7 +94,7 @@ def musteri_kaydet(conn, ad_soyad: str, eposta: str, telefon: str, parola: str, 
         ).fetchone()
     except UniqueViolation:  # aynı e-postayla aynı anda gelen ikinci kayıt
         raise kayitli from None
-    return {"id": k["id"], "ad_soyad": ad_soyad, "rol": "musteri"}
+    return {"id": k["id"], "ad_soyad": ad_soyad, "eposta": eposta, "rol": "musteri"}
 
 
 # --- Listeleme -------------------------------------------------------------
