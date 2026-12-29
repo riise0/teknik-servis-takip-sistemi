@@ -1,0 +1,65 @@
+# Teknik Servis ve Tamir Takip Sistemi
+
+SE 342 – Software Validation and Testing, Final Projesi
+Kutay Metin – 230706033 (bireysel)
+
+Müşteri arızalı cihazı için talep açar, servis görevlisi talebi teknisyene atar, teknisyen fiyat
+teklifi verir. Müşteri kabul ederse onarım yapılıp cihaz teslim edilir, reddederse talep kapanır.
+**Teklif kabul edilmeden onarım başlayamaz (BR-01).**
+
+**Yeni modül – filtreli raporlama (FR-09, FR-10):** Servis görevlisi talepleri açılma tarihi aralığı
+ve duruma göre birlikte filtreler; listeyi ve kayıt sayısını görür. Eşleşme yoksa 0 gösterilir.
+
+- Jira: https://kutaym17.atlassian.net/browse/SERVIS
+
+## Kurulum
+
+Gerekenler: Python 3.12+, PostgreSQL 15+ (geliştirme ve testler: Python 3.14, PostgreSQL 17).
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+copy .env.example .env
+```
+
+`.env` dosyasını açıp `PAROLA` yerine kendi PostgreSQL parolanızı yazın. Sonra:
+
+```powershell
+.venv\Scripts\python kur.py
+.venv\Scripts\python -m uvicorn app.main:app
+```
+
+Tarayıcıda http://127.0.0.1:8000 adresini açın. `kur.py` veritabanını oluşturur, `sql/schema.sql` ve
+`sql/seed.sql` dosyalarını çalıştırır; yeniden çalıştırılırsa veriler başlangıç hâline döner.
+
+## Demo kullanıcılar (parola: `demo1234`)
+
+| Rol | E-posta |
+|---|---|
+| Müşteri | ayse.yilmaz@example.com, mehmet.kaya@example.com, elif.demir@example.com |
+| Servis görevlisi | zeynep.arslan@example.com, hakan.celik@example.com |
+| Teknisyen | can.ozturk@example.com, burak.sahin@example.com, deniz.aydin@example.com |
+
+Bütün kişiler hayalîdir.
+
+## Testler
+
+Testler uygulamayı ayrı bir veritabanında (`servis_test`) başlatır ve bilgisayardaki Chrome ile
+kullanır. Ekran görüntüleri ve sonuçlar `kanit/<TUR>/` klasörüne yazılır.
+
+```powershell
+.venv\Scripts\python kur.py --test
+$env:TUR = "deneme"; .venv\Scripts\python -m pytest -v
+```
+
+## Klasörler
+
+| Yer | İçerik |
+|---|---|
+| `app/servisler.py` | FR-01…FR-08 iş kuralları |
+| `app/raporlar.py` | Yeni modül: filtreli raporlama |
+| `app/main.py`, `app/templates/` | Web sayfaları |
+| `sql/` | Veritabanı şeması, örnek veri, vizedeki iki sorgu |
+| `belgeler/` | Gereksinimler, diyagramlar, test tasarımı, statik inceleme |
+| `tests/` | TC-01…TC-15 otomatik testleri |
+| `kanit/` | Test sonuçları ve ekran görüntüleri |
