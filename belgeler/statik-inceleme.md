@@ -38,7 +38,7 @@ Satır numaraları incelenen commit'e aittir.
 
 ## Ek inceleme: müşteri kaydı (FR-11)
 
-29.12.2026, 14:20–14:21; commit `54f9483`. Aynı yöntem, yine kodu ilk kez gören bağımsız bir LLM inceleyicisiyle,
+29.12.2026, 14:19–14:20; commit `54f9483`. Aynı yöntem, yine kodu ilk kez gören bağımsız bir LLM inceleyicisiyle,
 kayıt kodu **hiç çalıştırılmadan** yapıldı. Ruff temiz; Bandit'in ikinci B608 uyarısı da aynı yanlış alarmdır.
 
 | No | Kontrol maddesi | İncelenen yer | Sonuç |
@@ -54,7 +54,7 @@ kayıt kodu **hiç çalıştırılmadan** yapıldı. Ruff temiz; Bandit'in ikinc
 
 ## İkinci inceleme
 
-29.12.2026, 14:37–14:40; commit `90ea17f`. Bütün teslim, projeyi ilk kez gören başka bir LLM inceleyicisine
+29.12.2026, 14:41–14:43; commit `90ea17f`. Bütün teslim, projeyi ilk kez gören başka bir LLM inceleyicisine
 yönergeye göre kontrol ettirildi.
 
 | No | Kontrol maddesi | İncelenen yer | Sonuç |

@@ -106,6 +106,14 @@ dd { margin: 0; overflow-wrap: anywhere; }
 .sayac { display: flex; align-items: baseline; gap: 10px; margin: 0 0 14px; }
 .sayac strong { font: 600 2rem/1 var(--baslik); }
 
+@media (max-width: 1240px) {
+  .icerde { grid-template-columns: 200px minmax(0, 1fr); }
+  .icerde main { padding: 28px 24px; }
+  table { font-size: .86rem; }
+  th, td { padding: 10px 8px; }
+  td .rozet { padding: 2px 7px; font-size: .8rem; }
+}
+
 @media (max-width: 760px) {
   body, .disarda { display: block; }
   .icerde header { position: static; height: auto; gap: 14px; padding: 16px 0; }

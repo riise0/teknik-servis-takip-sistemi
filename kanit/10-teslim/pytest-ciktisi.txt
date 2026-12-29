@@ -1,0 +1,35 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\kutay\venvs\servis\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\kutay\OneDrive\Desktop\SE342 Final\teknik-servis
+plugins: anyio-4.16.0
+collecting ... collected 26 items
+
+tests/test_ikinci_inceleme.py::test_tc25_baska_cihazin_seri_numarasi PASSED [  3%]
+tests/test_ikinci_inceleme.py::test_tc26_sifirla_baslayan_tutar PASSED   [  7%]
+tests/test_kayit.py::test_tc19_kayit_ve_talep PASSED                     [ 11%]
+tests/test_kayit.py::test_tc20_kayitli_eposta PASSED                     [ 15%]
+tests/test_kayit.py::test_tc21_parola_siniri PASSED                      [ 19%]
+tests/test_kayit.py::test_tc22_rol_secilemez PASSED                      [ 23%]
+tests/test_kayit.py::test_tc23_turkce_harfli_eposta PASSED               [ 26%]
+tests/test_kayit.py::test_tc24_silinmis_hesap PASSED                     [ 30%]
+tests/test_mevcut_islevler.py::test_tc01_talep_acma PASSED               [ 34%]
+tests/test_mevcut_islevler.py::test_tc02_bos_marka PASSED                [ 38%]
+tests/test_mevcut_islevler.py::test_tc03_teknisyene_atama PASSED         [ 42%]
+tests/test_mevcut_islevler.py::test_tc04_teklif_tutari_siniri PASSED     [ 46%]
+tests/test_mevcut_islevler.py::test_tc05_kabulsuz_onarim PASSED          [ 50%]
+tests/test_mevcut_islevler.py::test_tc06_teklifi_reddetme PASSED         [ 53%]
+tests/test_mevcut_islevler.py::test_tc07_baska_musterinin_teklifi PASSED [ 57%]
+tests/test_mevcut_islevler.py::test_tc08_bastan_sona_surec PASSED        [ 61%]
+tests/test_raporlama.py::test_tc09_iki_olcut_birlikte PASSED             [ 65%]
+tests/test_raporlama.py::test_tc10_gun_sinirlari PASSED                  [ 69%]
+tests/test_raporlama.py::test_tc11_bos_sonuc PASSED                      [ 73%]
+tests/test_raporlama.py::test_tc12_ters_tarih_araligi PASSED             [ 76%]
+tests/test_raporlama.py::test_tc13_yeni_talep_raporda PASSED             [ 80%]
+tests/test_raporlama.py::test_tc14_rapor_yetkisi PASSED                  [ 84%]
+tests/test_raporlama.py::test_tc15_gecersiz_parametreler PASSED          [ 88%]
+tests/test_statik_bulgular.py::test_tc16_binlik_noktali_tutar PASSED     [ 92%]
+tests/test_statik_bulgular.py::test_tc17_on_bininci_talep PASSED         [ 96%]
+tests/test_statik_bulgular.py::test_tc18_nul_karakteri PASSED            [100%]
+
+============================= 26 passed in 30.04s =============================

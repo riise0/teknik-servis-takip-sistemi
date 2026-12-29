@@ -147,6 +147,9 @@ def test_tc08_bastan_sona_surec(istemci, db):
     adim("hakan.celik", "Cihazı teslim et")
     i.kare()
     t, tk = db(TALEP, 10)[0], db(TEKLIF, 10)[0]
+    zamanlar = (t["atama_zamani"], tk["karar_zamani"], t["tamamlanma_zamani"], t["teslim_zamani"])
+    i.not_al(f"teklif: {tk['durum']}, {tk['tutar']} TL; atama, karar, tamamlanma, teslim zamanları: "
+             + ", ".join(f"{z:%H:%M:%S}" if z else "yok" for z in zamanlar))
     assert t["durum"] == "Teslim Edildi" and tk["durum"] == "Kabul Edildi"
     assert tk["tutar"] == Decimal("1250.50")
-    assert all((t["atama_zamani"], tk["karar_zamani"], t["tamamlanma_zamani"], t["teslim_zamani"]))
+    assert all(zamanlar)
