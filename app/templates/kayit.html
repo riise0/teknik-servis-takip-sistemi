@@ -1,0 +1,16 @@
+{% extends "temel.html" %}
+{% block baslik %}Müşteri kaydı{% endblock %}
+{% block icerik %}
+<section class="kart dar">
+  <h1>Müşteri kaydı</h1>
+  <form method="post" action="/kayit">
+    <label>Ad soyad <input name="ad_soyad" maxlength="100" autocomplete="name" value="{{ form.ad_soyad or '' }}" autofocus required></label>
+    <label>E-posta <input name="eposta" type="email" maxlength="150" autocomplete="email" value="{{ form.eposta or '' }}" required></label>
+    <label>Telefon (isteğe bağlı) <input name="telefon" type="tel" maxlength="20" autocomplete="tel" value="{{ form.telefon or '' }}"></label>
+    <label>Parola (en az 8 karakter) <input name="parola" type="password" autocomplete="new-password" required></label>
+    <label>Parola tekrar <input name="parola_tekrar" type="password" autocomplete="new-password" required></label>
+    <button>Kayıt ol</button>
+  </form>
+  <p class="alt-baglanti">Hesabınız var mı? <a href="/giris">Giriş sayfası</a></p>
+</section>
+{% endblock %}

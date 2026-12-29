@@ -1,10 +1,14 @@
-"""İş kuralları (FR-01 ... FR-08). Web katmanından bağımsızdır."""
+"""İş kuralları (FR-01 ... FR-08, FR-11). Web katmanından bağımsızdır."""
 import re
 from decimal import Decimal, InvalidOperation
 
-from app.guvenlik import parola_dogru_mu
+from psycopg.errors import UniqueViolation
+
+from app.guvenlik import parola_dogru_mu, parola_ozeti
 
 EN_BUYUK_TUTAR = Decimal("99999999.99")
+EN_KISA_PAROLA = 8
+EN_UZUN_PAROLA = 128
 
 # Rol adı -> kullanıcı tablosu. Tablo adı yalnızca buradan alınır, kullanıcıdan gelmez.
 ROL_TABLOLARI = {
@@ -46,6 +50,36 @@ def giris_yap(conn, eposta: str, parola: str):
         if k and parola_dogru_mu(parola, k["parola_ozeti"]):
             return {"id": k["id"], "ad_soyad": k["ad_soyad"], "rol": rol}
     return None
+
+
+def musteri_kaydet(conn, ad_soyad: str, eposta: str, telefon: str, parola: str, parola_tekrar: str):
+    """FR-11: yeni müşteri oluşturur. Kayıt ekranından yalnızca müşteri rolü açılabilir."""
+    ad_soyad = _zorunlu(ad_soyad, "Ad soyad", 100)
+    eposta = _zorunlu(eposta, "E-posta", 150).lower()
+    if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", eposta):
+        raise ServisHatasi("Geçerli bir e-posta adresi yazın.")
+    telefon = telefon.strip()
+    if telefon and not re.fullmatch(r"[0-9+() -]{7,20}", telefon):
+        raise ServisHatasi("Geçerli bir telefon numarası yazın ya da alanı boş bırakın.")
+    if len(parola) < EN_KISA_PAROLA:
+        raise ServisHatasi(f"Parola en az {EN_KISA_PAROLA} karakter olmalıdır.")
+    if len(parola) > EN_UZUN_PAROLA:
+        raise ServisHatasi(f"Parola en fazla {EN_UZUN_PAROLA} karakter olabilir.")
+    if parola != parola_tekrar:
+        raise ServisHatasi("Parolalar aynı değil.")
+    kayitli = ServisHatasi("Bu e-posta adresi zaten kayıtlı.")
+    for tablo in ROL_TABLOLARI.values():
+        if conn.execute(f"SELECT 1 FROM {tablo} WHERE eposta = %s", (eposta,)).fetchone():
+            raise kayitli
+    try:
+        k = conn.execute(
+            "INSERT INTO musteriler (ad_soyad, eposta, telefon, parola_ozeti) "
+            "VALUES (%s, %s, %s, %s) RETURNING id",
+            (ad_soyad, eposta, telefon or None, parola_ozeti(parola)),
+        ).fetchone()
+    except UniqueViolation:  # aynı e-postayla aynı anda gelen ikinci kayıt
+        raise kayitli from None
+    return {"id": k["id"], "ad_soyad": ad_soyad, "rol": "musteri"}
 
 
 # --- Listeleme -------------------------------------------------------------

@@ -89,6 +89,31 @@ def giris(request: Request, eposta: str = Form(""), parola: str = Form("")):
     return RedirectResponse("/", status_code=303)
 
 
+@app.get("/kayit", response_class=HTMLResponse)
+def kayit_sayfasi(request: Request):
+    return sayfa(request, "kayit.html", form={})
+
+
+@app.post("/kayit")
+def kayit(
+    request: Request,
+    ad_soyad: str = Form(""),
+    eposta: str = Form(""),
+    telefon: str = Form(""),
+    parola: str = Form(""),
+    parola_tekrar: str = Form(""),
+):
+    try:
+        with baglanti() as conn:
+            k = servisler.musteri_kaydet(conn, ad_soyad, eposta, telefon, parola, parola_tekrar)
+    except ServisHatasi as e:
+        form = {"ad_soyad": ad_soyad, "eposta": eposta, "telefon": telefon}
+        return sayfa(request, "kayit.html", 400, form=form, hata=str(e))
+    request.session.clear()
+    request.session["kullanici"] = k
+    return RedirectResponse("/", status_code=303)
+
+
 @app.post("/cikis")
 def cikis(request: Request):
     request.session.clear()
