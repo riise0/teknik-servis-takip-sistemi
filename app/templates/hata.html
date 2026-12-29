@@ -1,0 +1,9 @@
+{% extends "temel.html" %}
+{% block baslik %}İşlem yapılamadı{% endblock %}
+{% block icerik %}
+<section class="kart dar">
+  <h1>İşlem yapılamadı</h1>
+  <p class="mesaj hata" role="alert">{{ mesaj }}</p>
+  <a href="/">Taleplere dön</a>
+</section>
+{% endblock %}

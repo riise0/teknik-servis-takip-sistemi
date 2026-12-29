@@ -1,0 +1,15 @@
+{% extends "temel.html" %}
+{% block baslik %}Yeni talep{% endblock %}
+{% block icerik %}
+<section class="kart dar">
+  <h1>Yeni servis talebi</h1>
+  <form method="post" action="/talepler/yeni">
+    <label>Cihaz türü <input name="cihaz_turu" maxlength="50" value="{{ form.cihaz_turu or '' }}"></label>
+    <label>Marka <input name="marka" maxlength="50" value="{{ form.marka or '' }}"></label>
+    <label>Model <input name="model" maxlength="100" value="{{ form.model or '' }}"></label>
+    <label>Seri numarası (isteğe bağlı) <input name="seri_no" maxlength="50" value="{{ form.seri_no or '' }}"></label>
+    <label>Arıza açıklaması <textarea name="aciklama" rows="4" maxlength="1000">{{ form.aciklama or '' }}</textarea></label>
+    <button>Talebi aç</button>
+  </form>
+</section>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "temel.html" %}
+{% block baslik %}Giriş{% endblock %}
+{% block icerik %}
+<section class="kart dar">
+  <h1>Giriş</h1>
+  <form method="post" action="/giris">
+    <label>E-posta <input name="eposta" type="email" value="{{ eposta or '' }}" autofocus required></label>
+    <label>Parola <input name="parola" type="password" required></label>
+    <button>Giriş yap</button>
+  </form>
+</section>
+{% endblock %}

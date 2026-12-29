@@ -1,0 +1,21 @@
+{% extends "temel.html" %}
+{% from "durum.html" import rozet %}
+{% block baslik %}Servis talepleri{% endblock %}
+{% block icerik %}
+<h1>{{ {"musteri": "Servis taleplerim", "gorevli": "Bütün servis talepleri", "teknisyen": "Bana atanan talepler"}[kullanici.rol] }}</h1>
+{% if talepler %}
+<div class="kart tablo">
+<table>
+  <thead><tr><th>Talep no</th><th>Müşteri</th><th>Cihaz</th><th>Teknisyen</th><th>Açılma</th><th>Durum</th></tr></thead>
+  <tbody>
+  {% for t in talepler %}
+  <tr>
+    <td><a href="/talepler/{{ t.id }}">{{ t.talep_no }}</a></td><td>{{ t.musteri }}</td><td>{{ t.cihaz }}</td>
+    <td>{{ t.teknisyen or "–" }}</td><td>{{ t.acilma_zamani | zaman }}</td><td>{{ rozet(t.durum) }}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% else %}<p>Kayıtlı talep yok.</p>{% endif %}
+{% endblock %}

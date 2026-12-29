@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block baslik %}Teknik Servis{% endblock %}</title>
+  <link rel="stylesheet" href="/static/stil.css">
+</head>
+<body>
+<header>
+  <a class="marka" href="/">Teknik Servis ve Tamir Takip</a>
+  {% if kullanici %}
+  <nav>
+    <a href="/">Talepler</a>
+    {% if kullanici.rol == "musteri" %}<a href="/talepler/yeni">Yeni talep</a>{% endif %}
+  </nav>
+  <form method="post" action="/cikis" class="oturum">
+    <span>{{ kullanici.ad_soyad }} · {{ {"musteri": "Müşteri", "gorevli": "Servis görevlisi", "teknisyen": "Teknisyen"}[kullanici.rol] }}</span>
+    <button class="ikincil">Çıkış</button>
+  </form>
+  {% endif %}
+</header>
+<main>
+  {% if bilgi %}<p class="mesaj bilgi" role="status">{{ bilgi }}</p>{% endif %}
+  {% if hata %}<p class="mesaj hata" role="alert">{{ hata }}</p>{% endif %}
+  {% block icerik %}{% endblock %}
+</main>
+</body>
+</html>

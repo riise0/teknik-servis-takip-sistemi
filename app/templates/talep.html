@@ -1,0 +1,58 @@
+{% extends "temel.html" %}
+{% from "durum.html" import rozet %}
+{% block baslik %}{{ t.talep_no }}{% endblock %}
+{% block icerik %}
+<h1>{{ t.talep_no }} <span id="talep-durumu">{{ rozet(t.durum) }}</span></h1>
+<div class="iki">
+<section class="kart">
+  <h2>Talep</h2>
+  <dl>
+    <dt>Müşteri</dt><dd>{{ t.musteri }}</dd>
+    <dt>Cihaz</dt><dd>{{ t.cihaz_turu }} – {{ t.cihaz }}</dd>
+    <dt>Arıza</dt><dd>{{ t.ariza_aciklamasi }}</dd>
+    <dt>Açılma</dt><dd>{{ t.acilma_zamani | zaman }}</dd>
+    <dt>Teknisyen</dt><dd>{{ t.teknisyen or "–" }}</dd>
+    <dt>Atayan</dt><dd>{{ t.atayan or "–" }}{% if t.atayan %} ({{ t.atama_zamani | zaman }}){% endif %}</dd>
+    <dt>Onarım bitişi</dt><dd>{{ t.tamamlanma_zamani | zaman }}</dd>
+    <dt>Teslim</dt><dd>{{ t.teslim_zamani | zaman }}</dd>
+  </dl>
+</section>
+<section class="kart">
+  <h2>Fiyat teklifi</h2>
+  {% if t.teklif_durumu %}
+  <dl>
+    <dt>Durum</dt><dd id="teklif-durumu">{{ rozet(t.teklif_durumu) }}</dd>
+    <dt>İnceleme notu</dt><dd>{{ t.inceleme_notu }}</dd>
+    <dt>Tutar</dt><dd>{{ t.tutar | tl }} (KDV dahil)</dd>
+    <dt>Karar zamanı</dt><dd>{{ t.karar_zamani | zaman }}</dd>
+  </dl>
+  {% else %}<p>Henüz teklif yok.</p>{% endif %}
+
+  {% if kullanici.rol == "gorevli" and t.durum == "Açıldı" %}
+  <form method="post" action="/talepler/{{ t.id }}/ata">
+    <label>Teknisyen
+      <select name="teknisyen_id">{% for k in teknisyenler %}<option value="{{ k.id }}">{{ k.ad_soyad }}</option>{% endfor %}</select>
+    </label>
+    <button>Teknisyene ata</button>
+  </form>
+  {% elif kullanici.rol == "teknisyen" and t.durum == "Atandı" %}
+  <form method="post" action="/talepler/{{ t.id }}/teklif">
+    <label>İnceleme notu <textarea name="inceleme_notu" rows="3" maxlength="1000"></textarea></label>
+    <label>Tutar (TL) <input name="tutar" inputmode="decimal"></label>
+    <button>Teklif ver</button>
+  </form>
+  {% elif kullanici.rol == "musteri" and t.teklif_durumu == "Müşteri Bekleniyor" %}
+  <div class="dugmeler">
+    <form method="post" action="/talepler/{{ t.id }}/kabul"><button>Teklifi kabul et</button></form>
+    <form method="post" action="/talepler/{{ t.id }}/ret"><button class="tehlike">Teklifi reddet</button></form>
+  </div>
+  {% elif kullanici.rol == "teknisyen" and t.durum == "Teklif Verildi" %}
+  <form method="post" action="/talepler/{{ t.id }}/onarim-baslat"><button>Onarımı başlat</button></form>
+  {% elif kullanici.rol == "teknisyen" and t.durum == "Onarımda" %}
+  <form method="post" action="/talepler/{{ t.id }}/onarim-tamamla"><button>Onarımı tamamla</button></form>
+  {% elif kullanici.rol == "gorevli" and t.durum == "Onarım Tamamlandı" %}
+  <form method="post" action="/talepler/{{ t.id }}/teslim"><button>Cihazı teslim et</button></form>
+  {% endif %}
+</section>
+</div>
+{% endblock %}

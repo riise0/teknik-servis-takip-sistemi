@@ -1,0 +1,3 @@
+{% macro rozet(durum) -%}
+<span class="rozet {{ {"Açıldı": "mavi", "Atandı": "mavi", "Teklif Verildi": "sari", "Müşteri Bekleniyor": "sari", "Onarımda": "sari", "Kapandı (Ret)": "kirmizi", "Reddedildi": "kirmizi"}.get(durum, "yesil") }}">{{ durum }}</span>
+{%- endmacro %}
