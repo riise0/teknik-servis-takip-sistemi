@@ -1,0 +1,37 @@
+# Statik İnceleme Kaydı
+
+| | |
+|---|---|
+| **Tarih** | 29.12.2026, 13:38–13:45 |
+| **Yöntem** | Kontrol listesine dayalı **Technical Review** (teknik inceleme) ve otomatik statik analiz (Bandit, Ruff) |
+| **İncelenen** | LLM ile yazılan kod: `app/`, `sql/schema.sql`, `kur.py` (commit `a3e5a7f`); gereksinimler FR-01…FR-10 |
+| **İnceleyen** | Kutay Metin; kodu yazan oturumdan ayrı, kodu ilk kez gören bağımsız bir LLM inceleyicisinin yardımıyla |
+| **Kural** | İnceleme sırasında kod, test ve sunucu **çalıştırılmadı**; yalnızca okundu |
+
+Satır numaraları incelenen commit'e aittir.
+
+## Kontrol maddeleri ve bulgular
+
+| No | Kontrol maddesi | İncelenen yer | Sonuç |
+|---|---|---|---|
+| S-01 | Rapor, FR-09 ve FR-10 kabul kriterlerini karşılıyor mu? (iki ölçüt birlikte, gün sınırları, sayı = satır, boş ölçüt) | `app/raporlar.py` 27–50, `rapor.html` | **Uygun.** Bitiş günü "ertesi günden küçük" koşuluyla tamamen dahil; ölçütler AND ile birleşiyor |
+| S-02 | Talep numarası her zaman benzersiz mi? (FR-01) | `app/servisler.py` 129 (`talep_ac`) | **Bulgu B1** |
+| S-03 | Para tutarı kullanıcının yazdığı gibi mi kaydediliyor? (FR-03) | `app/servisler.py` 151 (`tutari_coz`) | **Bulgu B2** |
+| S-04 | Geçersiz girdi uygulamayı çökertebilir mi? | `app/servisler.py` 20 (`_zorunlu`), 32 (`giris_yap`) | **Bulgu B3** |
+| S-05 | SQL enjeksiyonu ve XSS var mı? | Bütün sorgular ve şablonlar | **Uygun.** Değerler parametreyle gidiyor, şablonlar metni kaçışlıyor. Bandit'in tek uyarısı (B608, `servisler.py` 33) yanlış alarm: tablo adı koddaki sabit listeden geliyor |
+| S-06 | Her sayfa rol ve sahiplik kontrolü yapıyor mu? | `app/main.py` 101–207, `talep_getir` | **Uygun.** Rapor yalnızca servis görevlisine açık |
+| S-07 | Aynı anda gelen istekler veriyi bozabilir mi? | `_talebi_kilitle`, `talep_ac` 112–123 | Durum geçişleri uygun (satır kilidi). **Bulgu B4** |
+| S-08 | Belge ve kod tutarlı mı, gizli bilgi var mı? | `gereksinimler.md`, `sql/`, `app/main.py` 14 | Parola kodda yok. **Bulgu B6, B7** |
+
+## Bulgu ayrıntıları
+
+| No | Önem | Bulgu ve etkisi | Karar |
+|---|---|---|---|
+| B1 | Yüksek | `lpad(id, 4)` dört haneden uzun numarayı keser: 10000. ve 10001. talep aynı numarayı (`SRV-2026-1000`) alır, kayıt hata verir ve talep açılamaz. | Dinamik testle doğrulanacak: **TC-17** |
+| B2 | Yüksek | Virgül noktaya çevrildiği için "1.500" yazımı 1,50 TL olarak kaydedilir. Arayüz tutarları "1.500,00 TL" biçiminde gösterdiğinden bu yazım çok olasıdır; talep başına tek teklif olduğu için (V-03) sonradan düzeltilemez. | Dinamik testle doğrulanacak: **TC-16** |
+| B3 | Orta | NUL karakteri (`%00`) içeren metin veritabanı sürücüsünde yakalanmayan hataya, yani HTTP 500'e yol açar; giriş formu da etkilenir. | Dinamik testle doğrulanacak: **TC-18** |
+| B4 | Orta | Yeni bir seri numarasıyla aynı anda iki talep açılırsa ikincisi HTTP 500 alabilir. Veri bozulmaz. | Açık risk |
+| B5 | Orta | Kayıtlı seri numarası farklı marka ve modelle girilirse kayıtlı cihaz kullanılır, kullanıcı uyarılmaz. | Açık risk |
+| B6 | Düşük | `/openapi.json` oturumsuz açılabiliyor. | Düzeltilecek |
+| B7 | Düşük | `queries.sql` başlığında eski veritabanı adı yazıyor; seri numarası kuralı gereksinim belgesinde yok. | Düzeltilecek |
+| B8 | Düşük | Bilgi mesajı adres çubuğundan geliyor; hazırlanmış bir bağlantı sayfada sahte mesaj gösterebilir (kod çalıştıramaz). | Açık risk |
