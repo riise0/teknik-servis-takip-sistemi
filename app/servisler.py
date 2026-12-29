@@ -22,9 +22,14 @@ class ServisHatasi(Exception):
     """Kullanıcıya gösterilecek hata."""
 
 
+def _saklanamaz(deger: str) -> bool:
+    """NUL karakteri ya da UTF-8'e çevrilemeyen karakter içeren metin veritabanına yazılamaz."""
+    return "\x00" in deger or any("\ud800" <= k <= "\udfff" for k in deger)
+
+
 def _nul_yok(deger: str, alan: str):
-    """PostgreSQL metinde NUL karakterini saklayamaz; veritabanına gitmeden reddedilir (SERVIS-50)."""
-    if "\x00" in deger:
+    """Saklanamayacak metin veritabanına gitmeden reddedilir (SERVIS-50)."""
+    if _saklanamaz(deger):
         raise ServisHatasi(f"{alan} geçersiz karakter içeriyor.")
 
 
@@ -40,7 +45,7 @@ def _zorunlu(deger: str, alan: str, en_uzun: int) -> str:
 
 def giris_yap(conn, eposta: str, parola: str):
     """E-posta ve parola doğruysa kullanıcıyı rolüyle döndürür, değilse None."""
-    if "\x00" in eposta:
+    if _saklanamaz(eposta + parola):
         return None
     for rol, tablo in ROL_TABLOLARI.items():
         k = conn.execute(
@@ -55,12 +60,14 @@ def giris_yap(conn, eposta: str, parola: str):
 def musteri_kaydet(conn, ad_soyad: str, eposta: str, telefon: str, parola: str, parola_tekrar: str):
     """FR-11: yeni müşteri oluşturur. Kayıt ekranından yalnızca müşteri rolü açılabilir."""
     ad_soyad = _zorunlu(ad_soyad, "Ad soyad", 100)
-    eposta = _zorunlu(eposta, "E-posta", 150).lower()
-    if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", eposta):
+    eposta = _zorunlu(eposta, "E-posta", 150)
+    if not re.fullmatch(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", eposta):
         raise ServisHatasi("Geçerli bir e-posta adresi yazın.")
+    eposta = eposta.lower()
     telefon = telefon.strip()
     if telefon and not re.fullmatch(r"[0-9+() -]{7,20}", telefon):
         raise ServisHatasi("Geçerli bir telefon numarası yazın ya da alanı boş bırakın.")
+    _nul_yok(parola, "Parola")
     if len(parola) < EN_KISA_PAROLA:
         raise ServisHatasi(f"Parola en az {EN_KISA_PAROLA} karakter olmalıdır.")
     if len(parola) > EN_UZUN_PAROLA:
