@@ -5,7 +5,7 @@ Gerçek sonuçlar ve kanıtlar `kanit/` klasöründedir.
 
 **Ortak ön koşul:** Her testten önce `servis_test` veritabanı silinip `schema.sql` ve `seed.sql`
 ile yeniden kurulur; böylece her test aynı başlangıç verisiyle başlar. Testler gerçek uygulamayı
-gerçek PostgreSQL üzerinde, Chrome tarayıcısıyla kullanır. Bütün demo parolaları `demo1234`.
+gerçek PostgreSQL üzerinde, Chrome tarayıcısıyla kullanır. Demo hesapları ve parolaları README dosyasındadır.
 
 ## 1. Mevcut işlevler (modülden önce ve sonra çalıştırılır: regresyon)
 
@@ -52,7 +52,7 @@ Kayıt ekranı yazılmadan **önce** tasarlanmıştır.
 | Test ID | Gereksinim | Tür | Ön koşul | Test verisi | Adımlar | Beklenen sonuç |
 |---|---|---|---|---|---|---|
 | TC-19 | FR-11 (K1, K5), FR-01 | Entegrasyon | Oturum kapalı | Selin Koç, selin.koc@example.com, 0555 000 00 01, 10 karakterlik parola | Kayıt ol → çıkış yap → aynı bilgilerle giriş yap → talep aç | Oturum müşteri olarak açılır; giriş başarılı; talep SRV-<yıl>-0010 açılır; parola veritabanında özet olarak durur |
-| TC-20 | FR-11 (K2) | Negatif | Oturum kapalı | AYSE.YILMAZ@example.com (müşteri), zeynep.arslan@example.com (görevli) | İki e-postayla ayrı ayrı kayıt olmayı dene | İkisinde de "Bu e-posta adresi zaten kayıtlı."; müşteri sayısı 3 kalır |
+| TC-20 | FR-11 (K2) | Negatif | Oturum kapalı | AYSE.YILMAZ@example.com (müşteri), servisgorevlisi1@example.com (görevli) | İki e-postayla ayrı ayrı kayıt olmayı dene | İkisinde de "Bu e-posta adresi zaten kayıtlı."; müşteri sayısı 3 kalır |
 | TC-21 | FR-11 (K3) | Sınır değer, negatif | Oturum kapalı | 7 karakterlik parola; 8 karakterlik ama tekrarı farklı parola; 8 karakterlik parola | Üç parolayla sırayla kayıt olmayı dene | İlk ikisi hata mesajı verir, müşteri sayısı 3 kalır; 8 karakterlik parola kabul edilir |
 | TC-22 | FR-11 (K4) | Negatif (yetki) | Oturum kapalı | Kayıt isteğine eklenmiş `rol=gorevli` alanı | İsteği gönder → `/rapor` adresini aç | Hesap müşteri olarak açılır; rapor HTTP 403 verir; görevli sayısı değişmez |
 | TC-23 | FR-11 (K2) | Sınır değer, negatif | Oturum kapalı | 75 adet "İ" + `@example.com`; `AYŞE.YILMAZ@example.com` | İki e-postayla kayıt isteği gönder | İkisinde de "Geçerli bir e-posta adresi yazın."; HTTP 500 yok, müşteri sayısı 3 kalır |

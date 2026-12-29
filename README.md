@@ -35,15 +35,15 @@ copy .env.example .env
 Tarayıcıda http://127.0.0.1:8000 adresini açın. `kur.py` veritabanını oluşturur, `sql/schema.sql` ve
 `sql/seed.sql` dosyalarını çalıştırır; yeniden çalıştırılırsa veriler başlangıç hâline döner.
 
-## Demo kullanıcılar (parola: `demo1234`)
+## Demo kullanıcılar
 
 | Rol | E-posta |
 |---|---|
 | Müşteri | ayse.yilmaz@example.com, mehmet.kaya@example.com, elif.demir@example.com |
-| Servis görevlisi | zeynep.arslan@example.com, hakan.celik@example.com |
-| Teknisyen | can.ozturk@example.com, burak.sahin@example.com, deniz.aydin@example.com |
+| Servis görevlisi | servisgorevlisi1@example.com, hakan.celik@example.com |
+| Teknisyen | teknisyen1@example.com, burak.sahin@example.com, deniz.aydin@example.com |
 
-Bütün kişiler hayalîdir.
+Parola: `servisgorevlisi1` ve `teknisyen1` için `123456789`, diğerleri için `demo1234`. Bütün kişiler hayalîdir.
 
 ## Testler
 

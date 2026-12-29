@@ -27,6 +27,7 @@ PORT = 8010
 ADRES = f"http://127.0.0.1:{PORT}"
 KANIT = KOK / "kanit" / os.environ.get("TUR", "son-calistirma")
 SONUCLAR = []
+PAROLALAR = {"servisgorevlisi1": "123456789", "teknisyen1": "123456789"}  # örnek veri (seed.sql)
 
 
 @pytest.fixture(scope="session")
@@ -84,7 +85,7 @@ class Istemci:
         self.baglam.clear_cookies()
         self.s.goto("/giris")
         self.s.fill("[name=eposta]", f"{ad}@example.com")
-        self.s.fill("[name=parola]", "demo1234")
+        self.s.fill("[name=parola]", PAROLALAR.get(ad, "demo1234"))
         self.s.click("text=Giriş yap")
         self.s.wait_for_url(ADRES + "/")
 

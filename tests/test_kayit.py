@@ -38,7 +38,7 @@ def test_tc19_kayit_ve_talep(istemci, db):
 
 def test_tc20_kayitli_eposta(istemci, db):
     i = istemci
-    for ad, eposta in (("musteri", "AYSE.YILMAZ@example.com"), ("gorevli", "zeynep.arslan@example.com")):
+    for ad, eposta in (("musteri", "AYSE.YILMAZ@example.com"), ("gorevli", "servisgorevlisi1@example.com")):
         kayit_formu(i, eposta, "demo123456")
         i.kare(ad)
         i.not_al(f"{eposta}: {i.mesaj()}")

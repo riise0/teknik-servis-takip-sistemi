@@ -16,7 +16,7 @@ FROM servis_talepleri st
 JOIN teknisyenler t ON t.id = st.teknisyen_id
 JOIN cihazlar     c ON c.id = st.cihaz_id
 JOIN musteriler   m ON m.id = c.musteri_id
-WHERE t.eposta = 'can.ozturk@example.com'
+WHERE t.eposta = 'teknisyen1@example.com'
   AND st.durum NOT IN ('Teslim Edildi', 'Kapandı (Ret)')
 ORDER BY st.atama_zamani;
 

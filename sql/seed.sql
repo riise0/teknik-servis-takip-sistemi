@@ -11,7 +11,8 @@ SET client_encoding = 'UTF8';
 TRUNCATE teklifler, servis_talepleri, cihazlar,
          teknisyenler, servis_gorevlileri, musteriler RESTART IDENTITY;
 
--- Bütün örnek kullanıcıların demo parolası: demo1234 (PBKDF2-SHA256 özeti saklanır).
+-- Demo parolaları (PBKDF2-SHA256 özeti saklanır): servisgorevlisi1 ve teknisyen1 için 123456789,
+-- diğer örnek kullanıcılar için demo1234.
 INSERT INTO musteriler (ad_soyad, eposta, telefon, parola_ozeti) VALUES
     ('Ayşe Yılmaz', 'ayse.yilmaz@example.com', '0500 000 00 01',
         'pbkdf2_sha256$200000$7683674f7cf66bb37a1c84e172ee1131$2c33316a3711629c372c1b6b86c939ec3d8094ba3abebdfda79f29dd3a2beace'),   -- id 1
@@ -21,14 +22,14 @@ INSERT INTO musteriler (ad_soyad, eposta, telefon, parola_ozeti) VALUES
         'pbkdf2_sha256$200000$f554c06a2c622575d39a8927bfed458a$ee3c4648d477c5ad166e0217dbe209b1c090e0950e59a14a36de88dc00c9bc0e');   -- id 3
 
 INSERT INTO servis_gorevlileri (ad_soyad, eposta, parola_ozeti) VALUES
-    ('Zeynep Arslan', 'zeynep.arslan@example.com',
-        'pbkdf2_sha256$200000$18c4bc4b66ac506129d8f5090dfbd524$0509abcc1075643f528ef8b6a777f666009c053f38d47bc7e3ae27ada626c4fc'),   -- id 1
+    ('Zeynep Arslan', 'servisgorevlisi1@example.com',
+        'pbkdf2_sha256$200000$7a0c6043137c8efb709b41b344c19482$640b3bc21570257e6f1456359891362a0e17dabe912277aa7ce2821106c622d5'),   -- id 1
     ('Hakan Çelik',   'hakan.celik@example.com',
         'pbkdf2_sha256$200000$ad9579d9b42cd7935e206f095a371f97$53202cad298db7c57246ea1f140bec87fa4c61914d48e97185d63611b2bfd05f');   -- id 2
 
 INSERT INTO teknisyenler (ad_soyad, eposta, parola_ozeti) VALUES
-    ('Can Öztürk',  'can.ozturk@example.com',
-        'pbkdf2_sha256$200000$a52dd43a8a625cb3f1816fd8dc2100a7$9d965cab516b502e574317db661b8fd72267ab80b7c6863c6884d8d3fead5146'),   -- id 1
+    ('Can Öztürk',  'teknisyen1@example.com',
+        'pbkdf2_sha256$200000$fa3dca14e448694bd594252cd8429485$764af0bb9b42107e50769241bd1db0041063c054fdde6f0082fac02c63b2e42b'),   -- id 1
     ('Burak Şahin', 'burak.sahin@example.com',
         'pbkdf2_sha256$200000$33fc3ae2933f59ce49efda30c5866d2a$9db2068022bb1399aa7171700015aafb412b68ebf501a99dc0f550f3880896b8'),   -- id 2
     ('Deniz Aydın', 'deniz.aydin@example.com',

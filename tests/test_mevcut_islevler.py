@@ -41,7 +41,7 @@ def test_tc02_bos_marka(istemci, db):
 
 def test_tc03_teknisyene_atama(istemci, db):
     i = istemci
-    i.giris("zeynep.arslan")
+    i.giris("servisgorevlisi1")
     i.s.goto("/talepler/7")
     i.s.select_option("[name=teknisyen_id]", label="Burak Şahin")
     i.s.click("button:has-text('Teknisyene ata')")
@@ -56,7 +56,7 @@ def test_tc03_teknisyene_atama(istemci, db):
 
 def test_tc04_teklif_tutari_siniri(istemci, db):
     i = istemci
-    i.giris("can.ozturk")
+    i.giris("teknisyen1")
 
     def teklif(tutar):
         i.s.goto("/talepler/6")
@@ -80,7 +80,7 @@ def test_tc04_teklif_tutari_siniri(istemci, db):
 
 def test_tc05_kabulsuz_onarim(istemci, db):
     i = istemci
-    i.giris("can.ozturk")
+    i.giris("teknisyen1")
     i.s.goto("/talepler/4")
     i.s.click("text=Onarımı başlat")
     i.kare()
@@ -100,7 +100,7 @@ def test_tc06_teklifi_reddetme(istemci, db):
     assert tk["durum"] == "Reddedildi" and tk["karar_zamani"] is not None
     assert i.durum() == "Kapandı (Ret)"
 
-    i.giris("can.ozturk")
+    i.giris("teknisyen1")
     yanit = i.s.request.post("/talepler/4/onarim-baslat")
     i.s.goto(yanit.url)
     i.kare("onarim-istegi")

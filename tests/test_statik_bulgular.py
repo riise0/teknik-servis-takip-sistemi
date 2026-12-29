@@ -5,7 +5,7 @@ from decimal import Decimal
 
 def test_tc16_binlik_noktali_tutar(istemci, db):
     i = istemci
-    i.giris("can.ozturk")
+    i.giris("teknisyen1")
     i.s.goto("/talepler/6")
     i.s.fill("[name=inceleme_notu]", "Şarj soketi değişecek")
     i.s.fill("[name=tutar]", "1.500")

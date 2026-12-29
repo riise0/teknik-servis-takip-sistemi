@@ -22,7 +22,7 @@ def sonuc(i):
 
 def test_tc09_iki_olcut_birlikte(istemci):
     i = istemci
-    i.giris("zeynep.arslan")
+    i.giris("servisgorevlisi1")
     filtrele(i, "2026-12-02", "2026-12-03", "Teklif Verildi")
     i.kare()
     sayi, liste = sonuc(i)
@@ -36,7 +36,7 @@ def test_tc10_gun_sinirlari(istemci):
         conn.execute(degistir, ("2026-12-04 23:59:59", 7))
         conn.execute(degistir, ("2026-12-05 00:00:00", 8))
     i = istemci
-    i.giris("zeynep.arslan")
+    i.giris("servisgorevlisi1")
     filtrele(i, "2026-12-04", "2026-12-04")
     i.kare()
     sayi, liste = sonuc(i)
@@ -46,7 +46,7 @@ def test_tc10_gun_sinirlari(istemci):
 
 def test_tc11_bos_sonuc(istemci):
     i = istemci
-    i.giris("zeynep.arslan")
+    i.giris("servisgorevlisi1")
     filtrele(i, "2026-12-01", "2026-12-01", "Açıldı")
     i.kare()
     sayi, liste = sonuc(i)
@@ -58,7 +58,7 @@ def test_tc11_bos_sonuc(istemci):
 
 def test_tc12_ters_tarih_araligi(istemci):
     i = istemci
-    i.giris("zeynep.arslan")
+    i.giris("servisgorevlisi1")
     filtrele(i, "2026-12-05", "2026-12-01")
     i.kare()
     listeler = i.s.locator("table").count()
@@ -72,7 +72,7 @@ def test_tc13_yeni_talep_raporda(istemci):
     bugun = date.today().isoformat()
 
     def say(durum, ad):
-        i.giris("zeynep.arslan")
+        i.giris("servisgorevlisi1")
         filtrele(i, bugun, bugun, durum)
         i.kare(ad)
         i.not_al(f'{ad}: "{durum}" = {sonuc(i)[0]}')
@@ -106,7 +106,7 @@ def test_tc14_rapor_yetkisi(istemci):
 
 def test_tc15_gecersiz_parametreler(istemci):
     i = istemci
-    i.giris("zeynep.arslan")
+    i.giris("servisgorevlisi1")
     for ad, adres in (("tarih", "/rapor?baslangic=2026-02-30"), ("durum", "/rapor?durum=Bilinmeyen")):
         yanit = i.s.goto(adres)
         i.kare(ad)
