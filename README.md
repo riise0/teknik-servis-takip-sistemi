@@ -65,5 +65,5 @@ $env:TUR = "deneme"; .venv\Scripts\python -m pytest -v
 | `app/main.py`, `app/templates/` | Web sayfaları |
 | `sql/` | Veritabanı şeması, örnek veri, vizedeki iki sorgu |
 | `belgeler/` | Gereksinimler, diyagramlar, test tasarımı, statik inceleme |
-| `tests/` | TC-01…TC-24 otomatik testleri ve NFR ölçümü |
+| `tests/` | TC-01…TC-26 otomatik testleri ve NFR ölçümü |
 | `kanit/` | Test sonuçları ve ekran görüntüleri |

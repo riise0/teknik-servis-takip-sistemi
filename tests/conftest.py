@@ -97,7 +97,7 @@ class Istemci:
 
     def not_al(self, metin):
         """Gözlenen (gerçek) sonucu kaydeder."""
-        self.gercek.append(metin)
+        self.gercek.append(" ".join(metin.split()))
 
     def kare(self, ad=""):
         dosya = f"{self.test_id}{'-' + ad if ad else ''}.png"

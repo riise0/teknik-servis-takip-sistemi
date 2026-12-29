@@ -68,6 +68,16 @@ kod düzeltilmeden **önce** yazılmıştır.
 |---|---|---|---|---|---|---|
 | TC-24 | FR-01, FR-11 | Uç durum, negatif | Yeni kayıt olan müşterinin oturumu açık; hesabı veritabanından silinmiş | Tablet, Samsung, Tab S9, "Şarj olmuyor" | Yeni talep formunu doldur → hesabı sil → Talebi aç | Giriş sayfası açılır; HTTP 500 yok, talep oluşmaz |
 
+### İkinci incelemede bulunan hatalar
+
+Proje teslimden önce bağımsız olarak yeniden incelendi. Açık bırakılan B5 ve yeni bulunan B11 için testler,
+kod düzeltilmeden **önce** yazılmıştır.
+
+| Test ID | Gereksinim | Tür | Ön koşul | Test verisi | Adımlar | Beklenen sonuç |
+|---|---|---|---|---|---|---|
+| TC-25 | FR-01 | Negatif | Ayşe Yılmaz girişli; SN-1001 kendi Lenovo ThinkPad E14 cihazına kayıtlı | Telefon, Apple, iPhone 15, SN-1001; sonra aynı seri numarasıyla Lenovo ThinkPad E14 | İki talebi sırayla açmayı dene | Birincisi: "Bu seri numarası başka bir cihaza kayıtlı: Lenovo ThinkPad E14.", talep açılmaz. İkincisi açılır |
+| TC-26 | FR-03 | Sınır değer (biçim) | Teknisyen 1 girişli; SRV-2026-0006 "Atandı" | Tutar: `0.500` | Talebi aç → notu ve tutarı gir → Teklif ver | Teklif 0,50 TL olarak kaydedilir (500 TL olmaz) |
+
 ## 5. Regresyon
 
 TC-01…TC-08, modül eklendikten sonra ve hatalar düzeltildikten sonra aynı test koduyla, aynı başlangıç verisiyle yeniden çalıştırılır.
@@ -81,7 +91,7 @@ Beklenen: 18 testin de PASS kalması.
 | Tür | Testler |
 |---|---|
 | Normal | TC-01, TC-03, TC-06, TC-09 |
-| Negatif / geçersiz girdi | TC-02, TC-04, TC-05, TC-06, TC-07, TC-12, TC-14, TC-15, TC-18, TC-20, TC-21, TC-22, TC-23, TC-24 |
-| Sınır değer / uç durum | TC-04, TC-10, TC-11, TC-16, TC-17, TC-21, TC-23, TC-24 |
+| Negatif / geçersiz girdi | TC-02, TC-04, TC-05, TC-06, TC-07, TC-12, TC-14, TC-15, TC-18, TC-20, TC-21, TC-22, TC-23, TC-24, TC-25 |
+| Sınır değer / uç durum | TC-04, TC-10, TC-11, TC-16, TC-17, TC-21, TC-23, TC-24, TC-26 |
 | Entegrasyon | TC-08, TC-13, TC-19 |
 | Regresyon | TC-01…TC-08 (modülden sonra ve düzeltmelerden sonra), TC-01…TC-18 (kayıt ekranından sonra) |
