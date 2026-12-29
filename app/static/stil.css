@@ -38,3 +38,7 @@ dd { margin: 0; overflow-wrap: anywhere; }
 .mesaj { padding: 10px 14px; border-radius: 6px; margin: 0 0 16px; }
 .mesaj.bilgi { background: #dcfce7; color: #14532d; }
 .mesaj.hata { background: #fee2e2; color: #7f1d1d; }
+.filtre { display: flex; flex-wrap: wrap; align-items: end; gap: 12px 16px; margin-bottom: 16px; }
+.filtre label { margin: 0; }
+.filtre a { padding: 9px 0; }
+.sayac { font-size: 1.1rem; }

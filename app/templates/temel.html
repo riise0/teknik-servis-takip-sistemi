@@ -13,6 +13,7 @@
   <nav>
     <a href="/">Talepler</a>
     {% if kullanici.rol == "musteri" %}<a href="/talepler/yeni">Yeni talep</a>{% endif %}
+    {% if kullanici.rol == "gorevli" %}<a href="/rapor">Rapor</a>{% endif %}
   </nav>
   <form method="post" action="/cikis" class="oturum">
     <span>{{ kullanici.ad_soyad }} · {{ {"musteri": "Müşteri", "gorevli": "Servis görevlisi", "teknisyen": "Teknisyen"}[kullanici.rol] }}</span>

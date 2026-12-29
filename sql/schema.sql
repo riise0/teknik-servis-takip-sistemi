@@ -137,3 +137,6 @@ FOR EACH ROW EXECUTE FUNCTION karar_verilmis_teklifi_koru();
 -- İki sorgunun filtrelediği sütunlar için indeksler (NFR-01)
 CREATE INDEX idx_talepler_teknisyen ON servis_talepleri (teknisyen_id);
 CREATE INDEX idx_teklifler_durum    ON teklifler (durum);
+
+-- Final modülü: rapor filtresinin kullandığı sütunlar (FR-09)
+CREATE INDEX idx_talepler_acilma ON servis_talepleri (acilma_zamani, durum);

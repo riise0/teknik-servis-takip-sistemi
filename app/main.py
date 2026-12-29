@@ -7,7 +7,7 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from starlette.middleware.sessions import SessionMiddleware
 
-from app import ayarlar, servisler
+from app import ayarlar, raporlar, servisler
 from app.servisler import ServisHatasi
 from app.veritabani import baglanti
 
@@ -197,3 +197,21 @@ def onarim_tamamla(request: Request, talep_id: int):
 def teslim(request: Request, talep_id: int):
     k = kullanici_al(request, "gorevli")
     return adim_calistir(talep_id, "Cihaz teslim edildi.", servisler.teslim_et, k, talep_id)
+
+
+# --- Rapor (final modülü) --------------------------------------------------
+
+
+@app.get("/rapor", response_class=HTMLResponse)
+def rapor(request: Request, baslangic: str = "", bitis: str = "", durum: str = ""):
+    kullanici_al(request, "gorevli")
+    veri = {
+        "filtre": {"baslangic": baslangic, "bitis": bitis, "durum": durum},
+        "durumlar": raporlar.DURUMLAR,
+    }
+    try:
+        with baglanti() as conn:
+            veri["talepler"] = raporlar.talepleri_filtrele(conn, baslangic, bitis, durum)
+    except ServisHatasi as e:
+        return sayfa(request, "rapor.html", 400, talepler=None, hata=str(e), **veri)
+    return sayfa(request, "rapor.html", **veri)
