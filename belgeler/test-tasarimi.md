@@ -86,6 +86,9 @@ Beklenen: modülden önceki sonuçların aynısı.
 Kayıt ekranı eklendikten sonra TC-01…TC-18 aynı biçimde yeniden çalıştırılır.
 Beklenen: 18 testin de PASS kalması.
 
+Yeni arayüzden, TC-24…TC-26 düzeltmelerinden sonra ve teslim sürümünde bütün testler baştan çalıştırılır.
+Beklenen: hepsinin PASS olması.
+
 ## 6. Kapsanan test türleri
 
 | Tür | Testler |
@@ -94,4 +97,4 @@ Beklenen: 18 testin de PASS kalması.
 | Negatif / geçersiz girdi | TC-02, TC-04, TC-05, TC-06, TC-07, TC-12, TC-14, TC-15, TC-18, TC-20, TC-21, TC-22, TC-23, TC-24, TC-25 |
 | Sınır değer / uç durum | TC-04, TC-10, TC-11, TC-16, TC-17, TC-21, TC-23, TC-24, TC-26 |
 | Entegrasyon | TC-08, TC-13, TC-19 |
-| Regresyon | TC-01…TC-08 (modülden sonra ve düzeltmelerden sonra), TC-01…TC-18 (kayıt ekranından sonra) |
+| Regresyon | TC-01…TC-08 (modülden sonra ve düzeltmelerden sonra), TC-01…TC-18 (kayıt ekranından sonra), bütün testler (yeni arayüzden sonra ve teslim sürümünde) |

@@ -1,9 +1,9 @@
-NFR ölçümü – 29.12.2026 13:48
-NFR-03 kurulum: 636 ms, hatasız (hedef < 60.000 ms)
+NFR ölçümü – 29.12.2026 14:54
+NFR-03 kurulum: 674 ms, hatasız (hedef < 60.000 ms)
 NFR-02 geçersiz durum: reddedildi (servis_talepleri_durum_check)
 NFR-02 sıfır tutar: reddedildi (teklifler_tutar_check)
 NFR-02 negatif tutar: reddedildi (teklifler_tutar_check)
 NFR-02 olmayan cihaz: reddedildi (servis_talepleri_cihaz_id_fkey)
-NFR-01 queries.sql sorgu 1: 13 ms, 3336 satır (hedef < 2.000 ms)
-NFR-01 queries.sql sorgu 2: 28 ms, 10003 satır (hedef < 2.000 ms)
-NFR-01 rapor filtresi: 7 ms, 892 satır (hedef < 2.000 ms)
+NFR-01 queries.sql sorgu 1: 25 ms, 3336 satır (hedef < 2.000 ms)
+NFR-01 queries.sql sorgu 2: 49 ms, 10003 satır (hedef < 2.000 ms)
+NFR-01 rapor filtresi: 16 ms, 892 satır (hedef < 2.000 ms)

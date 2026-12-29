@@ -18,7 +18,7 @@ Satır numaraları incelenen commit'e aittir.
 | S-02 | Talep numarası her zaman benzersiz mi? (FR-01) | `app/servisler.py` 129 (`talep_ac`) | **Bulgu B1** |
 | S-03 | Para tutarı kullanıcının yazdığı gibi mi kaydediliyor? (FR-03) | `app/servisler.py` 151 (`tutari_coz`) | **Bulgu B2** |
 | S-04 | Geçersiz girdi uygulamayı çökertebilir mi? | `app/servisler.py` 20 (`_zorunlu`), 32 (`giris_yap`) | **Bulgu B3** |
-| S-05 | SQL enjeksiyonu ve XSS var mı? | Bütün sorgular ve şablonlar | **Uygun.** Değerler parametreyle gidiyor, şablonlar metni kaçışlıyor. Bandit'in tek uyarısı (B608, `servisler.py` 33) yanlış alarm: tablo adı koddaki sabit listeden geliyor |
+| S-05 | SQL enjeksiyonu ve XSS var mı? | Bütün sorgular ve şablonlar | **Uygun.** Değerler parametreyle gidiyor, şablonlar metni kaçışlıyor. Bandit'in tek uyarısı (B608, `servisler.py` 33) yanlış alarm: tablo adı koddaki sabit listeden geliyor. Son sürümde aynı nedenle 3 uyarı var, hepsi aynı yanlış alarm |
 | S-06 | Her sayfa rol ve sahiplik kontrolü yapıyor mu? | `app/main.py` 101–207, `talep_getir` | **Uygun.** Rapor yalnızca servis görevlisine açık |
 | S-07 | Aynı anda gelen istekler veriyi bozabilir mi? | `_talebi_kilitle`, `talep_ac` 112–123 | Durum geçişleri uygun (satır kilidi). **Bulgu B4** |
 | S-08 | Belge ve kod tutarlı mı, gizli bilgi var mı? | `gereksinimler.md`, `sql/`, `app/main.py` 14 | Parola kodda yok. **Bulgu B6, B7** |
