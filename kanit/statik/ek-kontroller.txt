@@ -1,0 +1,4 @@
+Ek kontroller – 29.12.2026 14:47
+B4  aynı anda iki talep: birinci talep açıldı; ikinci istek → hata mesajı: Bu seri numarası az önce kaydedildi. Yeniden deneyin.
+B6  oturumsuz açılan API belgesi adresleri: yok
+B10 bozuk karakterli parola → hata mesajı: Parola geçersiz karakter içeriyor.

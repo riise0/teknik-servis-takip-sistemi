@@ -32,7 +32,7 @@ Satır numaraları incelenen commit'e aittir.
 | B3 | Orta | NUL karakteri (`%00`) içeren metin veritabanı sürücüsünde yakalanmayan hataya, yani HTTP 500'e yol açar; giriş formu da etkilenir. | TC-18 ile doğrulandı, düzeltildi: **SERVIS-50** |
 | B4 | Orta | Yeni bir seri numarasıyla aynı anda iki talep açılırsa ikincisi HTTP 500 alabilir. Veri bozulmaz. | Düzeltildi; eş zamanlı iki bağlantıyla denendi (`kanit/statik/ek-kontroller.txt`) |
 | B5 | Orta | Kayıtlı seri numarası farklı marka ve modelle girilirse kayıtlı cihaz kullanılır, kullanıcı uyarılmaz. | Önce açık bırakıldı; TC-25 ile doğrulandı, düzeltildi: **SERVIS-51** |
-| B6 | Düşük | `/openapi.json` oturumsuz açılabiliyor. | Düzeltildi; adres artık 404 veriyor (`kanit/statik/ek-kontroller.txt`) |
+| B6 | Düşük | `/openapi.json` oturumsuz açılabiliyor. | Düzeltildi; adres kaldırıldı (`kanit/statik/ek-kontroller.txt`) |
 | B7 | Düşük | `queries.sql` başlığında eski veritabanı adı yazıyor; seri numarası kuralı gereksinim belgesinde yok. | Düzeltildi (V-10) |
 | B8 | Düşük | Bilgi mesajı adres çubuğundan geliyor; hazırlanmış bir bağlantı sayfada sahte mesaj gösterebilir (kod çalıştıramaz). | Açık risk |
 
