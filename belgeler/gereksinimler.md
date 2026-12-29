@@ -41,7 +41,7 @@ işlemleri, kargo, parola sıfırlama, e-posta doğrulama.
 | V-07 | Veritabanı iş kuralını (BR-01) ve alan kurallarını korur; durumların sırayla ilerlemesi (örneğin teklif reddedilince talebin kapanması) uygulama katmanında denetlenir (`app/servisler.py`). |
 | V-08 | Rapordaki tarih, talebin açılma tarihidir. Başlangıç ve bitiş günleri aralığa dahildir. |
 | V-09 | Demo kullanıcılar örnek veriyle gelir; parolalar veritabanında özet olarak saklanır. |
-| V-10 | Seri numarası isteğe bağlıdır. Bir seri numarası tek bir müşteriye kayıtlı olabilir. |
+| V-10 | Seri numarası isteğe bağlıdır. Bir seri numarası tek bir müşteriye ve tek bir cihaza (marka, model) kayıtlı olabilir. |
 
 ## 5. Durumlar
 

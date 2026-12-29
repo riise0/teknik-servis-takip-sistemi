@@ -30,9 +30,9 @@ Satır numaraları incelenen commit'e aittir.
 | B1 | Yüksek | `lpad(id, 4)` dört haneden uzun numarayı keser: 10000. ve 10001. talep aynı numarayı (`SRV-2026-1000`) alır, kayıt hata verir ve talep açılamaz. | TC-17 ile doğrulandı, düzeltildi: **SERVIS-49** |
 | B2 | Yüksek | Virgül noktaya çevrildiği için "1.500" yazımı 1,50 TL olarak kaydedilir. Arayüz tutarları "1.500,00 TL" biçiminde gösterdiğinden bu yazım çok olasıdır; talep başına tek teklif olduğu için (V-03) sonradan düzeltilemez. | TC-16 ile doğrulandı, düzeltildi: **SERVIS-48** |
 | B3 | Orta | NUL karakteri (`%00`) içeren metin veritabanı sürücüsünde yakalanmayan hataya, yani HTTP 500'e yol açar; giriş formu da etkilenir. | TC-18 ile doğrulandı, düzeltildi: **SERVIS-50** |
-| B4 | Orta | Yeni bir seri numarasıyla aynı anda iki talep açılırsa ikincisi HTTP 500 alabilir. Veri bozulmaz. | Açık risk |
-| B5 | Orta | Kayıtlı seri numarası farklı marka ve modelle girilirse kayıtlı cihaz kullanılır, kullanıcı uyarılmaz. | Uygulamada doğrulandı, düzeltilmedi. Açık hata: **SERVIS-51** |
-| B6 | Düşük | `/openapi.json` oturumsuz açılabiliyor. | Düzeltildi |
+| B4 | Orta | Yeni bir seri numarasıyla aynı anda iki talep açılırsa ikincisi HTTP 500 alabilir. Veri bozulmaz. | Düzeltildi; eş zamanlı iki bağlantıyla denendi (`kanit/statik/ek-kontroller.txt`) |
+| B5 | Orta | Kayıtlı seri numarası farklı marka ve modelle girilirse kayıtlı cihaz kullanılır, kullanıcı uyarılmaz. | Önce açık bırakıldı; TC-25 ile doğrulandı, düzeltildi: **SERVIS-51** |
+| B6 | Düşük | `/openapi.json` oturumsuz açılabiliyor. | Düzeltildi; adres artık 404 veriyor (`kanit/statik/ek-kontroller.txt`) |
 | B7 | Düşük | `queries.sql` başlığında eski veritabanı adı yazıyor; seri numarası kuralı gereksinim belgesinde yok. | Düzeltildi (V-10) |
 | B8 | Düşük | Bilgi mesajı adres çubuğundan geliyor; hazırlanmış bir bağlantı sayfada sahte mesaj gösterebilir (kod çalıştıramaz). | Açık risk |
 
@@ -50,6 +50,19 @@ kayıt kodu **hiç çalıştırılmadan** yapıldı. Ruff temiz; Bandit'in ikinc
 | No | Önem | Bulgu ve etkisi | Karar |
 |---|---|---|---|
 | B9 | Orta | "İ" harfi küçültülünce iki karaktere dönüşüyor: 75 "İ" içeren e-posta 150 karakter sınırını aşıp HTTP 500 verir; `ALİ@…` ile `ali@…` ayrı hesap olabilir. | Testten önce düzeltildi (SERVIS-53), **TC-23** ile doğrulandı |
-| B10 | Düşük | UTF-8'e çevrilemeyen karakter içeren parola HTTP 500 verebilir. | Testten önce düzeltildi (SERVIS-53) |
+| B10 | Düşük | UTF-8'e çevrilemeyen karakter içeren parola HTTP 500 verebilir. | Testten önce düzeltildi (SERVIS-53); `kanit/statik/ek-kontroller.txt` |
 
-Kararlar, incelemeden sonra yapılan düzeltme ve yeniden test (13:46) sonuçlarına göre güncellenmiştir.
+## İkinci inceleme
+
+29.12.2026, 14:37–14:40; commit `90ea17f`. Bütün teslim, projeyi ilk kez gören başka bir LLM inceleyicisine
+yönergeye göre kontrol ettirildi.
+
+| No | Kontrol maddesi | İncelenen yer | Sonuç |
+|---|---|---|---|
+| S-12 | Önceki düzeltmelerin yan etkisi var mı? | `app/servisler.py` 204 (`tutari_coz`) | **Bulgu B11** |
+
+| No | Önem | Bulgu ve etkisi | Karar |
+|---|---|---|---|
+| B11 | Orta | SERVIS-48 düzeltmesi sıfırla başlayan "0.500" yazımını da binlik sayıyor; 0,50 TL yerine 500 TL kaydedilir. | TC-26 ile doğrulandı, düzeltildi: **SERVIS-55** |
+
+Kararlar, incelemeden sonra yapılan düzeltme ve yeniden test sonuçlarına göre güncellenmiştir.

@@ -1,0 +1,52 @@
+Bandit – 29.12.2026 14:46
+Run started:2026-12-29 11:46:52.178943+00:00
+
+Test results:
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: app\servisler.py:52:14
+51	        k = conn.execute(
+52	            f"SELECT id, ad_soyad, parola_ozeti FROM {tablo} WHERE eposta = %s",
+53	            (eposta.strip().lower(),),
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: app\servisler.py:63:10
+62	    return conn.execute(
+63	        f"SELECT 1 FROM {ROL_TABLOLARI[k['rol']]} WHERE id = %s AND eposta = %s AND ad_soyad = %s",
+64	        (k["id"], k.get("eposta"), k["ad_soyad"]),
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: app\servisler.py:87:26
+86	    for tablo in ROL_TABLOLARI.values():
+87	        if conn.execute(f"SELECT 1 FROM {tablo} WHERE eposta = %s", (eposta,)).fetchone():
+88	            raise kayitli
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 529
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 0
+		Medium: 3
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 3
+		High: 0
+Files skipped (0):

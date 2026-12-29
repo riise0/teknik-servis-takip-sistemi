@@ -171,16 +171,23 @@ def talep_ac(conn, musteri, cihaz_turu, marka, model, seri_no, aciklama) -> int:
     cihaz = None
     if seri_no:
         cihaz = conn.execute(
-            "SELECT id, musteri_id FROM cihazlar WHERE seri_no = %s", (seri_no,)
+            "SELECT id, musteri_id, marka, model FROM cihazlar WHERE seri_no = %s", (seri_no,)
         ).fetchone()
         if cihaz and cihaz["musteri_id"] != musteri["id"]:
             raise ServisHatasi("Bu seri numarası başka bir müşteriye kayıtlı.")
+        if cihaz and (cihaz["marka"].lower(), cihaz["model"].lower()) != (marka.lower(), model.lower()):
+            raise ServisHatasi(  # SERVIS-51
+                f"Bu seri numarası başka bir cihaza kayıtlı: {cihaz['marka']} {cihaz['model']}."
+            )
     if cihaz is None:
-        cihaz = conn.execute(
-            "INSERT INTO cihazlar (musteri_id, cihaz_turu, marka, model, seri_no) "
-            "VALUES (%s, %s, %s, %s, %s) RETURNING id",
-            (musteri["id"], cihaz_turu, marka, model, seri_no),
-        ).fetchone()
+        try:
+            cihaz = conn.execute(
+                "INSERT INTO cihazlar (musteri_id, cihaz_turu, marka, model, seri_no) "
+                "VALUES (%s, %s, %s, %s, %s) RETURNING id",
+                (musteri["id"], cihaz_turu, marka, model, seri_no),
+            ).fetchone()
+        except UniqueViolation:  # aynı seri numarasıyla aynı anda gelen ikinci talep
+            raise ServisHatasi("Bu seri numarası az önce kaydedildi. Yeniden deneyin.") from None
 
     # Talep numarası, tablonun kendi sayacından üretilir; aynı numara iki kez verilemez.
     # En az dört hane yazılır; daha uzun numaralar kesilmez (SERVIS-49).
@@ -209,8 +216,8 @@ def teknisyene_ata(conn, gorevli, talep_id: int, teknisyen_id: int):
 def tutari_coz(metin: str) -> Decimal:
     """'1500', '1500,50', '1500.50' ve binlik noktalı '1.500' ya da '1.500,50' yazımını kabul eder."""
     metin = metin.strip()
-    if re.fullmatch(r"\d{1,3}(\.\d{3})+(,\d+)?", metin):
-        metin = metin.replace(".", "")  # nokta binlik ayırıcıdır (SERVIS-48)
+    if re.fullmatch(r"[1-9]\d{0,2}(\.\d{3})+(,\d+)?", metin):
+        metin = metin.replace(".", "")  # nokta binlik ayırıcıdır (SERVIS-48, SERVIS-55)
     try:
         tutar = Decimal(metin.replace(",", "."))
     except InvalidOperation:
