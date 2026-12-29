@@ -19,3 +19,33 @@ gerçek PostgreSQL üzerinde, Chrome tarayıcısıyla kullanır. Bütün demo pa
 | TC-06 | FR-05, FR-06 | Normal, negatif | Mehmet Kaya (müşteri) girişli; SRV-2026-0004 teklifi bekliyor | – | Teklifi reddet; sonra teknisyen olarak onarım başlatma isteği gönder | Teklif "Reddedildi", talep "Kapandı (Ret)", karar zamanı dolu; onarım isteği reddedilir, durum değişmez |
 | TC-07 | FR-04 | Negatif (yetki) | Elif Demir (müşteri) girişli; SRV-2026-0004 Mehmet Kaya'nın | – | Başka müşterinin talebini aç; kabul isteği gönder | "Talep bulunamadı."; teklif "Müşteri Bekleniyor" kalır |
 | TC-08 | FR-01…FR-04, FR-06…FR-08 | Entegrasyon | Başlangıç verisi | Telefon, Nokia, G42, "Şarj olmuyor"; teklif 1250,50 | Müşteri talep açar → görevli atar → teknisyen teklif verir → müşteri kabul eder → teknisyen onarımı başlatır ve tamamlar → görevli teslim eder | Son durum "Teslim Edildi"; teklif "Kabul Edildi"; tutar 1250,50; atama, karar, tamamlanma ve teslim zamanları dolu |
+
+## 2. Yeni modül: filtreli raporlama
+
+Başlangıç verisinde açılma günleri: 1 Aralık (0001, 0002), 2 Aralık (0003, 0004), 3 Aralık (0005, 0008),
+4 Aralık (0006, 0009), 5 Aralık (0007). Durumlar `sql/seed.sql` sonundaki tablodadır.
+
+| Test ID | Gereksinim | Tür | Ön koşul | Test verisi | Adımlar | Beklenen sonuç |
+|---|---|---|---|---|---|---|
+| TC-09 | FR-09 (K1, K3) | Normal | Zeynep Arslan (görevli) girişli | 02.12.2026–03.12.2026, "Teklif Verildi" | Rapor → filtreyi gir → Filtrele | 2 kayıt: SRV-2026-0004 ve SRV-2026-0005 |
+| TC-10 | FR-09 (K2, K4) | Sınır değer | Görevli girişli; 0007'nin açılma zamanı 04.12 23:59:59, 0008'inki 05.12 00:00:00 yapılır | 04.12.2026–04.12.2026, durum: hepsi | Rapor → filtreyi gir → Filtrele | 3 kayıt: 0006, 0007, 0009. 0008 listede yok |
+| TC-11 | FR-10 (K1) | Uç durum (boş sonuç) | Görevli girişli | 01.12.2026–01.12.2026, "Açıldı" | Rapor → filtreyi gir → Filtrele | Kayıt sayısı 0, "Filtreye uyan kayıt yok." |
+| TC-12 | FR-10 (K2) | Negatif | Görevli girişli | 05.12.2026–01.12.2026 | Rapor → filtreyi gir → Filtrele | "Başlangıç tarihi bitiş tarihinden sonra olamaz."; liste görünmez |
+| TC-13 | FR-09, FR-01, FR-02 | Entegrasyon | Başlangıç verisi | Bugün–bugün; "Açıldı" ve "Atandı" | Raporu aç → müşteri yeni talep açar → raporu yenile → görevli talebi atar → raporu iki durumla yenile | "Açıldı" sayısı 0 → 1 → 0; atamadan sonra "Atandı" 1 |
+| TC-14 | FR-09 (K5) | Negatif (yetki) | Ayşe Yılmaz (müşteri) girişli | – | `/rapor` adresini aç | "Bu işlem için yetkiniz yok." (HTTP 403); menüde Rapor bağlantısı yok |
+| TC-15 | FR-10 (K3) | Negatif | Görevli girişli | Adres çubuğundan `baslangic=2026-02-30`, sonra `durum=Bilinmeyen` | Adresleri aç | İkisinde de hata mesajı; sunucu hatası (HTTP 500) yok, liste görünmez |
+
+## 3. Regresyon
+
+TC-01…TC-08, modül eklendikten sonra aynı kodla, aynı başlangıç verisiyle yeniden çalıştırılır.
+Beklenen: modülden önceki sonuçların aynısı.
+
+## 4. Kapsanan test türleri
+
+| Tür | Testler |
+|---|---|
+| Normal | TC-01, TC-03, TC-06, TC-09 |
+| Negatif / geçersiz girdi | TC-02, TC-04, TC-05, TC-06, TC-07, TC-12, TC-14, TC-15 |
+| Sınır değer / uç durum | TC-04, TC-10, TC-11 |
+| Entegrasyon | TC-08, TC-13 |
+| Regresyon | TC-01…TC-08 (ikinci çalıştırma) |

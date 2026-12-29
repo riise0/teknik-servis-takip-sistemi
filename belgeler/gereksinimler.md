@@ -1,6 +1,6 @@
 # Teknik Servis ve Tamir Takip Sistemi – Gereksinim Belgesi
 
-SE 342 Yazılım Testi ve Doğrulama – Vize Projesi
+SE 342 Yazılım Testi ve Doğrulama – Final Projesi (vize belgesinin güncellenmiş hâli)
 Hazırlayan: Kutay Metin (230706033)
 
 ## 1. Amaç
@@ -13,19 +13,19 @@ süreci tek bir sistemde izlemek.
 | Aktör | Rolü |
 |---|---|
 | Müşteri | Servis talebi açar, fiyat teklifini kabul eder ya da reddeder. |
-| Servis görevlisi | Talebi teknisyene atar, onarılan cihazı müşteriye teslim eder. |
+| Servis görevlisi | Talebi teknisyene atar, onarılan cihazı müşteriye teslim eder, talepleri filtreleyip raporlar. |
 | Teknisyen | Cihazı inceler, fiyat teklifi hazırlar, onarımı yapar. |
 
 ## 3. Kapsam
 
 **Kapsam içi:** servis talebi açma, teknisyene atama, inceleme ve fiyat teklifi, müşterinin teklif
-kararı, onarım, teslim.
+kararı, onarım, teslim, **filtreli raporlama (final modülü)**, web arayüzü ve kullanıcı girişi.
 
 **Kapsam dışı (sistem bunları yapmaz):** ödeme alma, yedek parça ve stok takibi, garanti
 işlemleri, kargo.
 
-**Kapsam dışı (bu teslimde):** web arayüzü ve kullanıcı girişi. Vize teslimi analiz, tasarım ve
-veritabanını kapsar; uygulama geliştirme final projesinde yapılacaktır.
+**Finalde eklenenler:** web uygulaması, e-posta ve parola ile giriş, filtreli raporlama modülü
+(FR-09, FR-10).
 
 ## 4. Varsayımlar
 
@@ -37,7 +37,9 @@ veritabanını kapsar; uygulama geliştirme final projesinde yapılacaktır.
 | V-04 | Teklif tutarı Türk lirasıdır ve KDV dahildir. |
 | V-05 | Müşteri, servis görevlisi ve teknisyen sistemde kayıtlı kullanıcılardır; kayıt işlemi kapsam dışıdır. |
 | V-06 | Reddedilen talepte cihazın müşteriye iadesi sistemde ayrıca izlenmez. |
-| V-07 | Veritabanı iş kuralını (BR-01) ve alan kurallarını korur; durumların sırayla ilerlemesi (örneğin teklif reddedilince talebin kapanması) uygulama katmanında denetlenir ve final kapsamındadır. |
+| V-07 | Veritabanı iş kuralını (BR-01) ve alan kurallarını korur; durumların sırayla ilerlemesi (örneğin teklif reddedilince talebin kapanması) uygulama katmanında denetlenir (`app/servisler.py`). |
+| V-08 | Rapordaki tarih, talebin açılma tarihidir. Başlangıç ve bitiş günleri aralığa dahildir. |
+| V-09 | Demo kullanıcılar örnek veriyle gelir; parolalar veritabanında özet olarak saklanır. |
 
 ## 5. Durumlar
 
@@ -60,6 +62,26 @@ Teklif reddedilirse: Teklif Verildi → Kapandı (Ret).
 | FR-06 | Teknisyen onarımı yalnızca talebin kabul edilmiş bir teklifi varsa başlatır; talebin durumu "Onarımda" olur. Kabul edilmiş teklif yoksa sistem işlemi hata mesajıyla reddeder ve talebin durumu değişmez. |
 | FR-07 | Teknisyen "Onarımda" durumundaki talebin onarımını tamamlandı olarak işaretler. Talebin durumu "Onarım Tamamlandı" olur ve tamamlanma zamanı kaydedilir. |
 | FR-08 | Servis görevlisi "Onarım Tamamlandı" durumundaki cihazı müşteriye teslim eder. Talebin durumu "Teslim Edildi" olur ve teslim zamanı kaydedilir. |
+
+### Final modülü: filtreli raporlama
+
+| No | Gereksinim |
+|---|---|
+| FR-09 | Servis görevlisi, servis taleplerini açılma tarihi aralığı ve talep durumuna göre **birlikte** filtreler. Sistem yalnızca iki ölçüte birden uyan talepleri ve bunların sayısını gösterir. |
+| FR-10 | Filtreye uyan talep yoksa sistem boş sonuç mesajı ve kayıt sayısı olarak 0 gösterir. Filtre geçersizse hata mesajı gösterir ve sonuç listelemez. |
+
+**Kabul kriterleri**
+
+| No | Kriter |
+|---|---|
+| FR-09 / K1 | Tarih aralığı ve durum birlikte verildiğinde yalnızca ikisine de uyan talepler listelenir. |
+| FR-09 / K2 | Başlangıç ve bitiş günlerinde açılan talepler (00:00 ile 23:59:59 arası) sonuca dahildir. |
+| FR-09 / K3 | Gösterilen kayıt sayısı, listelenen satır sayısına eşittir. |
+| FR-09 / K4 | Boş bırakılan ölçüt uygulanmaz. |
+| FR-09 / K5 | Raporu yalnızca servis görevlisi açabilir. |
+| FR-10 / K1 | Eşleşme yoksa "Filtreye uyan kayıt yok." mesajı ve 0 görünür. |
+| FR-10 / K2 | Başlangıç bitişten sonraysa "Başlangıç tarihi bitiş tarihinden sonra olamaz." mesajı görünür, liste görünmez. |
+| FR-10 / K3 | Geçersiz tarih ya da tanımsız durum gönderilirse uygulama çökmez, hata mesajı gösterir. |
 
 ## 7. İşlevsel olmayan gereksinimler
 
