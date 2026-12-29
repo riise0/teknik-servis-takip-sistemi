@@ -1,0 +1,84 @@
+[
+  {
+    "test_id": "TC-01",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Sayfa başlığı: SRV-2026-0010 Açıldı; mesaj: Servis talebiniz açıldı.",
+    "kanit": [
+      "TC-01.png"
+    ],
+    "sure_sn": 0.75,
+    "zaman": "29.12.2026 13:13:06"
+  },
+  {
+    "test_id": "TC-02",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Mesaj: Marka boş bırakılamaz.; talep sayısı: 9",
+    "kanit": [
+      "TC-02.png"
+    ],
+    "sure_sn": 0.36,
+    "zaman": "29.12.2026 13:13:06"
+  },
+  {
+    "test_id": "TC-03",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Durum: Atandı; teknisyen_id: 2; atayan_gorevli_id: 1; atama zamanı: 2026-12-29 13:13:07.365107",
+    "kanit": [
+      "TC-03.png"
+    ],
+    "sure_sn": 0.65,
+    "zaman": "29.12.2026 13:13:07"
+  },
+  {
+    "test_id": "TC-04",
+    "sonuc": "PASS",
+    "gercek_sonuc": "0 TL: Tutar sıfırdan büyük olmalıdır., durum Atandı; 0,01 TL: Fiyat teklifi gönderildi., durum Teklif Verildi",
+    "kanit": [
+      "TC-04-tutar-0.png",
+      "TC-04-tutar-0.01.png"
+    ],
+    "sure_sn": 0.8,
+    "zaman": "29.12.2026 13:13:08"
+  },
+  {
+    "test_id": "TC-05",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Mesaj: Teklif kabul edilmeden onarım başlayamaz.; durum: Teklif Verildi",
+    "kanit": [
+      "TC-05.png"
+    ],
+    "sure_sn": 0.49,
+    "zaman": "29.12.2026 13:13:09"
+  },
+  {
+    "test_id": "TC-06",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Teklif: Reddedildi, talep: Kapandı (Ret), karar zamanı: 2026-12-29 13:13:10.064502; Onarım isteği: Bu işlem yalnızca \"Teklif Verildi\" durumundaki talep için yapılabilir (şu anki durum: \"Kapandı (Ret)\").",
+    "kanit": [
+      "TC-06-ret.png",
+      "TC-06-onarim-istegi.png"
+    ],
+    "sure_sn": 1.01,
+    "zaman": "29.12.2026 13:13:10"
+  },
+  {
+    "test_id": "TC-07",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Sayfa: Talep bulunamadı.; kabul isteği HTTP 404; teklif: Müşteri Bekleniyor",
+    "kanit": [
+      "TC-07.png"
+    ],
+    "sure_sn": 0.47,
+    "zaman": "29.12.2026 13:13:11"
+  },
+  {
+    "test_id": "TC-08",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Talep açma → Açıldı; Teknisyene ata → Atandı; Teklif ver → Teklif Verildi; Teklifi kabul et → Teklif Verildi; Onarımı başlat → Onarımda; Onarımı tamamla → Onarım Tamamlandı; Cihazı teslim et → Teslim Edildi",
+    "kanit": [
+      "TC-08.png"
+    ],
+    "sure_sn": 2.58,
+    "zaman": "29.12.2026 13:13:14"
+  }
+]

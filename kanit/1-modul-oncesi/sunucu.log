@@ -1,0 +1,106 @@
+INFO:     Started server process [12748]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59951 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59957 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59957 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59957 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59957 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:59957 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59957 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59957 - "POST /talepler/yeni HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:59957 - "GET /talepler/10?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59967 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59967 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59967 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:59967 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59967 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59967 - "POST /talepler/yeni HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:59975 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59975 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59975 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:59975 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59975 - "GET /talepler/7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59975 - "POST /talepler/7/ata HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:59975 - "GET /talepler/7?bilgi=Talep%20teknisyene%20atand%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59985 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59985 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59985 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:59985 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59985 - "GET /talepler/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59985 - "POST /talepler/6/teklif HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:59985 - "GET /talepler/6?hata=Tutar%20s%C4%B1f%C4%B1rdan%20b%C3%BCy%C3%BCk%20olmal%C4%B1d%C4%B1r. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59985 - "GET /talepler/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59985 - "POST /talepler/6/teklif HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:59985 - "GET /talepler/6?bilgi=Fiyat%20teklifi%20g%C3%B6nderildi. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59999 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59999 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59999 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:59999 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59999 - "GET /talepler/4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59999 - "POST /talepler/4/onarim-baslat HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:59999 - "GET /talepler/4?hata=Teklif%20kabul%20edilmeden%20onar%C4%B1m%20ba%C5%9Flayamaz. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60979 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60979 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60979 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:60979 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60979 - "GET /talepler/4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60979 - "POST /talepler/4/ret HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:60979 - "GET /talepler/4?bilgi=Teklifi%20reddettiniz%2C%20talep%20kapand%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60979 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60979 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:60979 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61594 - "POST /talepler/4/onarim-baslat HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61596 - "GET /talepler/4?hata=Bu%20i%C5%9Flem%20yaln%C4%B1zca%20%22Teklif%20Verildi%22%20durumundaki%20talep%20i%C3%A7in%20yap%C4%B1labilir%20%28%C5%9Fu%20anki%20durum%3A%20%22Kapand%C4%B1%20%28Ret%29%22%29. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60979 - "GET /talepler/4?hata=Bu%20i%C5%9Flem%20yaln%C4%B1zca%20%22Teklif%20Verildi%22%20durumundaki%20talep%20i%C3%A7in%20yap%C4%B1labilir%20%28%C5%9Fu%20anki%20durum%3A%20%22Kapand%C4%B1%20%28Ret%29%22%29. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61602 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61602 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61602 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61602 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61602 - "GET /talepler/4 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61607 - "POST /talepler/4/kabul HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61609 - "GET /talepler/4?hata=Talep%20bulunamad%C4%B1. HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61614 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61614 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "POST /talepler/yeni HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61614 - "GET /talepler/10?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61614 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "POST /talepler/10/ata HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61614 - "GET /talepler/10?bilgi=Talep%20teknisyene%20atand%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61614 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "POST /talepler/10/teklif HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61614 - "GET /talepler/10?bilgi=Fiyat%20teklifi%20g%C3%B6nderildi. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61614 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "POST /talepler/10/kabul HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61614 - "GET /talepler/10?bilgi=Teklifi%20kabul%20ettiniz. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61614 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "POST /talepler/10/onarim-baslat HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61614 - "GET /talepler/10?bilgi=Onar%C4%B1m%20ba%C5%9Flad%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61614 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "POST /talepler/10/onarim-tamamla HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61614 - "GET /talepler/10?bilgi=Onar%C4%B1m%20tamamland%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61614 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61614 - "POST /talepler/10/teslim HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:61614 - "GET /talepler/10?bilgi=Cihaz%20teslim%20edildi. HTTP/1.1" 200 OK
