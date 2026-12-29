@@ -1,4 +1,4 @@
-"""TC-19 ... TC-23: müşteri kaydı (FR-11)."""
+"""TC-19 ... TC-24: müşteri kaydı ve oturum (FR-11)."""
 from datetime import datetime
 
 MUSTERI_SAYISI = "SELECT count(*) AS n FROM musteriler"
@@ -93,3 +93,21 @@ def test_tc23_turkce_harfli_eposta(istemci, db):
     sayi = db(MUSTERI_SAYISI)[0]["n"]
     i.not_al(f"müşteri sayısı: {sayi}")
     assert sayi == 3
+
+
+def test_tc24_silinmis_hesap(istemci, db):
+    i = istemci
+    kayit_formu(i, "selin.koc@example.com", "demo123456")
+    i.s.wait_for_url("**/")
+    i.s.goto("/talepler/yeni")
+    for alan, deger in (("cihaz_turu", "Tablet"), ("marka", "Samsung"), ("model", "Tab S9"),
+                        ("aciklama", "Şarj olmuyor")):
+        i.s.fill(f"[name={alan}]", deger)
+    db("DELETE FROM musteriler WHERE eposta = 'selin.koc@example.com' RETURNING id")
+    with i.s.expect_navigation() as gecis:
+        i.s.click("text=Talebi aç")
+    i.kare()
+    sayi = db("SELECT count(*) AS n FROM servis_talepleri")[0]["n"]
+    i.not_al(f"HTTP {gecis.value.status}, açılan sayfa: {i.s.url.split('8010')[1]}; talep sayısı: {sayi}")
+    assert gecis.value.status == 200 and i.s.url.endswith("/giris")
+    assert sayi == 9

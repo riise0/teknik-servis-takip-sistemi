@@ -1,0 +1,13 @@
+[
+  {
+    "test_id": "TC-24",
+    "sonuc": "FAIL",
+    "gercek_sonuc": "HTTP 500, açılan sayfa: /talepler/yeni; talep sayısı: 9; AssertionError: assert (500 == 200)",
+    "kanit": [
+      "TC-24.png",
+      "TC-24-HATA.png"
+    ],
+    "sure_sn": 0.84,
+    "zaman": "29.12.2026 14:43:20"
+  }
+]

@@ -1,0 +1,9 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+E   AssertionError: assert (500 == 200)
+     +  where 500 = <Response url='http://127.0.0.1:8010/talepler/yeni' request=<Request url='http://127.0.0.1:8010/talepler/yeni' method='POST'>>.status
+     +    where <Response url='http://127.0.0.1:8010/talepler/yeni' request=<Request url='http://127.0.0.1:8010/talepler/yeni' method='POST'>> = <playwright._impl._sync_base.EventInfo object at 0x000001911906ECF0>.value
+C:\Users\kutay\OneDrive\Desktop\SE342 Final\teknik-servis\tests\test_kayit.py:112: AssertionError: assert (500 == 200)
+=========================== short test summary info ===========================
+FAILED tests/test_kayit.py::test_tc24_silinmis_hesap - AssertionError: assert...
+1 failed, 23 deselected in 2.98s
