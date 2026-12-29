@@ -11,7 +11,9 @@ from app import ayarlar, raporlar, servisler
 from app.servisler import ServisHatasi
 from app.veritabani import baglanti
 
-app = FastAPI(title="Teknik Servis ve Tamir Takip Sistemi", docs_url=None, redoc_url=None)
+app = FastAPI(
+    title="Teknik Servis ve Tamir Takip Sistemi", docs_url=None, redoc_url=None, openapi_url=None
+)
 app.add_middleware(SessionMiddleware, secret_key=ayarlar.SECRET_KEY, same_site="lax")
 app.mount("/static", StaticFiles(directory=ayarlar.KOK / "app" / "static"), name="static")
 sablonlar = Jinja2Templates(directory=ayarlar.KOK / "app" / "templates")

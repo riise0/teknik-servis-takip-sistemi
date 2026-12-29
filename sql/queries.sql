@@ -1,6 +1,6 @@
 -- Teknik Servis ve Tamir Takip Sistemi - sorgular
 -- schema.sql ve seed.sql çalıştırıldıktan sonra çalıştırılır.
--- Çalıştırma : psql -U postgres -d servis -f sql/queries.sql
+-- Çalıştırma : psql -U postgres -d servis_final -f sql/queries.sql
 
 SET client_encoding = 'UTF8';
 

@@ -1,4 +1,5 @@
 """İş kuralları (FR-01 ... FR-08). Web katmanından bağımsızdır."""
+import re
 from decimal import Decimal, InvalidOperation
 
 from app.guvenlik import parola_dogru_mu
@@ -17,7 +18,14 @@ class ServisHatasi(Exception):
     """Kullanıcıya gösterilecek hata."""
 
 
+def _nul_yok(deger: str, alan: str):
+    """PostgreSQL metinde NUL karakterini saklayamaz; veritabanına gitmeden reddedilir (SERVIS-50)."""
+    if "\x00" in deger:
+        raise ServisHatasi(f"{alan} geçersiz karakter içeriyor.")
+
+
 def _zorunlu(deger: str, alan: str, en_uzun: int) -> str:
+    _nul_yok(deger, alan)
     deger = deger.strip()
     if not deger:
         raise ServisHatasi(f"{alan} boş bırakılamaz.")
@@ -28,6 +36,8 @@ def _zorunlu(deger: str, alan: str, en_uzun: int) -> str:
 
 def giris_yap(conn, eposta: str, parola: str):
     """E-posta ve parola doğruysa kullanıcıyı rolüyle döndürür, değilse None."""
+    if "\x00" in eposta:
+        return None
     for rol, tablo in ROL_TABLOLARI.items():
         k = conn.execute(
             f"SELECT id, ad_soyad, parola_ozeti FROM {tablo} WHERE eposta = %s",
@@ -104,6 +114,7 @@ def talep_ac(conn, musteri, cihaz_turu, marka, model, seri_no, aciklama) -> int:
     marka = _zorunlu(marka, "Marka", 50)
     model = _zorunlu(model, "Model", 100)
     aciklama = _zorunlu(aciklama, "Arıza açıklaması", 1000)
+    _nul_yok(seri_no, "Seri numarası")
     seri_no = seri_no.strip() or None
     if seri_no and len(seri_no) > 50:
         raise ServisHatasi("Seri numarası en fazla 50 karakter olabilir.")
@@ -123,10 +134,11 @@ def talep_ac(conn, musteri, cihaz_turu, marka, model, seri_no, aciklama) -> int:
         ).fetchone()
 
     # Talep numarası, tablonun kendi sayacından üretilir; aynı numara iki kez verilemez.
+    # En az dört hane yazılır; daha uzun numaralar kesilmez (SERVIS-49).
     yeni = conn.execute(
         "WITH n AS (SELECT nextval(pg_get_serial_sequence('servis_talepleri', 'id')) AS id) "
         "INSERT INTO servis_talepleri (id, talep_no, cihaz_id, ariza_aciklamasi) "
-        "SELECT id, 'SRV-' || to_char(now(), 'YYYY') || '-' || lpad(id::text, 4, '0'), %s, %s "
+        "SELECT id, 'SRV-' || to_char(now(), 'YYYY') || '-' || lpad(id::text, greatest(4, length(id::text)), '0'), %s, %s "
         "FROM n RETURNING id",
         (cihaz["id"], aciklama),
     ).fetchone()
@@ -146,9 +158,12 @@ def teknisyene_ata(conn, gorevli, talep_id: int, teknisyen_id: int):
 
 
 def tutari_coz(metin: str) -> Decimal:
-    """'1500', '1500.50' ya da '1500,50' yazımını kabul eder."""
+    """'1500', '1500,50', '1500.50' ve binlik noktalı '1.500' ya da '1.500,50' yazımını kabul eder."""
+    metin = metin.strip()
+    if re.fullmatch(r"\d{1,3}(\.\d{3})+(,\d+)?", metin):
+        metin = metin.replace(".", "")  # nokta binlik ayırıcıdır (SERVIS-48)
     try:
-        tutar = Decimal(metin.strip().replace(",", "."))
+        tutar = Decimal(metin.replace(",", "."))
     except InvalidOperation:
         raise ServisHatasi("Tutar geçerli bir sayı olmalıdır.") from None
     if not tutar.is_finite():

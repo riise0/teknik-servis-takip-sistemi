@@ -38,7 +38,7 @@
   {% elif kullanici.rol == "teknisyen" and t.durum == "Atandı" %}
   <form method="post" action="/talepler/{{ t.id }}/teklif">
     <label>İnceleme notu <textarea name="inceleme_notu" rows="3" maxlength="1000"></textarea></label>
-    <label>Tutar (TL) <input name="tutar" inputmode="decimal"></label>
+    <label>Tutar (TL) <input name="tutar" inputmode="decimal" placeholder="Örnek: 1.500,00"></label>
     <button>Teklif ver</button>
   </form>
   {% elif kullanici.rol == "musteri" and t.teklif_durumu == "Müşteri Bekleniyor" %}

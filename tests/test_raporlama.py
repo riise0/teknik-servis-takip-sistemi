@@ -110,7 +110,7 @@ def test_tc15_gecersiz_parametreler(istemci):
     for ad, adres in (("tarih", "/rapor?baslangic=2026-02-30"), ("durum", "/rapor?durum=Bilinmeyen")):
         yanit = i.s.goto(adres)
         i.kare(ad)
-        i.not_al(f"{adres}: HTTP {yanit.status}, {i.s.locator('body').inner_text().splitlines()[-1]}")
+        i.not_al(f"{adres}: HTTP {yanit.status}, {i.mesaj()}")
         assert yanit.status < 500
         assert i.s.locator(".mesaj.hata").count() == 1
         assert i.s.locator("table").count() == 0
