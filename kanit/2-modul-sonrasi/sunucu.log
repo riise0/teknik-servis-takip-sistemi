@@ -1,0 +1,379 @@
+INFO:     Started server process [28584]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54475 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57353 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57353 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57353 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57353 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57353 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57353 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57353 - "POST /talepler/yeni HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57353 - "GET /talepler/10?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57362 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57362 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57362 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57362 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57362 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57362 - "POST /talepler/yeni HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:57370 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57370 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57370 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57370 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57370 - "GET /talepler/7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57370 - "POST /talepler/7/ata HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57370 - "GET /talepler/7?bilgi=Talep%20teknisyene%20atand%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57380 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57380 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57380 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57380 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57380 - "GET /talepler/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57380 - "POST /talepler/6/teklif HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57380 - "GET /talepler/6?hata=Tutar%20s%C4%B1f%C4%B1rdan%20b%C3%BCy%C3%BCk%20olmal%C4%B1d%C4%B1r. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57380 - "GET /talepler/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57380 - "POST /talepler/6/teklif HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57380 - "GET /talepler/6?bilgi=Fiyat%20teklifi%20g%C3%B6nderildi. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57394 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57394 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57394 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57394 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57394 - "GET /talepler/4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57394 - "POST /talepler/4/onarim-baslat HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57394 - "GET /talepler/4?hata=Teklif%20kabul%20edilmeden%20onar%C4%B1m%20ba%C5%9Flayamaz. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57404 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57404 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57404 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57404 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57404 - "GET /talepler/4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57404 - "POST /talepler/4/ret HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57404 - "GET /talepler/4?bilgi=Teklifi%20reddettiniz%2C%20talep%20kapand%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57404 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57404 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57404 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57414 - "POST /talepler/4/onarim-baslat HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57416 - "GET /talepler/4?hata=Bu%20i%C5%9Flem%20yaln%C4%B1zca%20%22Teklif%20Verildi%22%20durumundaki%20talep%20i%C3%A7in%20yap%C4%B1labilir%20%28%C5%9Fu%20anki%20durum%3A%20%22Kapand%C4%B1%20%28Ret%29%22%29. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57404 - "GET /talepler/4?hata=Bu%20i%C5%9Flem%20yaln%C4%B1zca%20%22Teklif%20Verildi%22%20durumundaki%20talep%20i%C3%A7in%20yap%C4%B1labilir%20%28%C5%9Fu%20anki%20durum%3A%20%22Kapand%C4%B1%20%28Ret%29%22%29. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57422 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57422 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57422 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57422 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57422 - "GET /talepler/4 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57427 - "POST /talepler/4/kabul HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57429 - "GET /talepler/4?hata=Talep%20bulunamad%C4%B1. HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57434 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57434 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /talepler/yeni HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57434 - "GET /talepler/10?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57434 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /talepler/10/ata HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57434 - "GET /talepler/10?bilgi=Talep%20teknisyene%20atand%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57434 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /talepler/10/teklif HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57434 - "GET /talepler/10?bilgi=Fiyat%20teklifi%20g%C3%B6nderildi. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57434 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /talepler/10/kabul HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57434 - "GET /talepler/10?bilgi=Teklifi%20kabul%20ettiniz. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57434 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /talepler/10/onarim-baslat HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57434 - "GET /talepler/10?bilgi=Onar%C4%B1m%20ba%C5%9Flad%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57434 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /talepler/10/onarim-tamamla HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57434 - "GET /talepler/10?bilgi=Onar%C4%B1m%20tamamland%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57434 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /talepler/10/teslim HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57434 - "GET /talepler/10?bilgi=Cihaz%20teslim%20edildi. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57475 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57475 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57475 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57475 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57475 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57475 - "GET /rapor?baslangic=2026-12-02&bitis=2026-12-03&durum=Teklif+Verildi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57484 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57484 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57484 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57484 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57484 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57484 - "GET /rapor?baslangic=2026-12-04&bitis=2026-12-04&durum= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57492 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57492 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57492 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57492 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57492 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57492 - "GET /rapor?baslangic=2026-12-01&bitis=2026-12-01&durum=A%C3%A7%C4%B1ld%C4%B1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57501 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57501 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57501 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57501 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57501 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57501 - "GET /rapor?baslangic=2026-12-05&bitis=2026-12-01&durum= HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:57509 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57509 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /rapor?baslangic=2026-12-29&bitis=2026-12-29&durum=A%C3%A7%C4%B1ld%C4%B1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57509 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "POST /talepler/yeni HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57509 - "GET /talepler/10?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57509 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /rapor?baslangic=2026-12-29&bitis=2026-12-29&durum=A%C3%A7%C4%B1ld%C4%B1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /talepler/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "POST /talepler/10/ata HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57509 - "GET /talepler/10?bilgi=Talep%20teknisyene%20atand%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57509 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /rapor?baslangic=2026-12-29&bitis=2026-12-29&durum=A%C3%A7%C4%B1ld%C4%B1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57509 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /rapor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "GET /rapor?baslangic=2026-12-29&bitis=2026-12-29&durum=Atand%C4%B1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57540 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57540 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57540 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57540 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57540 - "GET /rapor HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:57546 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57546 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57546 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57546 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57546 - "GET /rapor?baslangic=2026-02-30 HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:57546 - "GET /rapor?durum=Bilinmeyen HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:57554 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57554 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57554 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57554 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57554 - "GET /talepler/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57554 - "POST /talepler/6/teklif HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57554 - "GET /talepler/6?bilgi=Fiyat%20teklifi%20g%C3%B6nderildi. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57565 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57565 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57565 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57565 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57565 - "GET /talepler/yeni HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57565 - "POST /talepler/yeni HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57565 - "GET /talepler/10000?bilgi=Servis%20talebiniz%20a%C3%A7%C4%B1ld%C4%B1. HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57574 - "GET /giris HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57574 - "GET /static/stil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57574 - "POST /giris HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:57574 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57578 - "POST /talepler/yeni HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 425, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\applications.py", line 1226, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\routing.py", line 3210, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\routing.py", line 1423, in handle
+    await app(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\routing.py", line 201, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\routing.py", line 184, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\routing.py", line 789, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\routing.py", line 412, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+        _run_sync_endpoint, function=dependant.call, arguments=values
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+  File "C:\Users\kutay\OneDrive\Desktop\SE342 Final\teknik-servis\app\main.py", line 132, in yeni_talep
+    talep_id = servisler.talep_ac(conn, k, **form)
+  File "C:\Users\kutay\OneDrive\Desktop\SE342 Final\teknik-servis\app\servisler.py", line 119, in talep_ac
+    cihaz = conn.execute(
+            ~~~~~~~~~~~~^
+        "INSERT INTO cihazlar (musteri_id, cihaz_turu, marka, model, seri_no) "
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "VALUES (%s, %s, %s, %s, %s) RETURNING id",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        (musteri["id"], cihaz_turu, marka, model, seri_no),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).fetchone()
+    ^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\psycopg\connection.py", line 316, in execute
+    raise ex.with_traceback(None)
+psycopg.DataError: PostgreSQL text fields cannot contain NUL (0x00) bytes
+INFO:     127.0.0.1:57580 - "POST /giris HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 425, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\applications.py", line 1226, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\routing.py", line 697, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\routing.py", line 3210, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\routing.py", line 1423, in handle
+    await app(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\routing.py", line 201, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\routing.py", line 184, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\routing.py", line 789, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\routing.py", line 412, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+        _run_sync_endpoint, function=dependant.call, arguments=values
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+  File "C:\Users\kutay\OneDrive\Desktop\SE342 Final\teknik-servis\app\main.py", line 82, in giris
+    k = servisler.giris_yap(conn, eposta, parola)
+  File "C:\Users\kutay\OneDrive\Desktop\SE342 Final\teknik-servis\app\servisler.py", line 32, in giris_yap
+    k = conn.execute(
+        ~~~~~~~~~~~~^
+        f"SELECT id, ad_soyad, parola_ozeti FROM {tablo} WHERE eposta = %s",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        (eposta.strip().lower(),),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).fetchone()
+    ^
+  File "C:\Users\kutay\venvs\servis\Lib\site-packages\psycopg\connection.py", line 316, in execute
+    raise ex.with_traceback(None)
+psycopg.DataError: PostgreSQL text fields cannot contain NUL (0x00) bytes

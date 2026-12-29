@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Tarih** | 29.12.2026, 13:38–13:45 |
+| **Tarih** | 29.12.2026, 13:38–13:41 |
 | **Yöntem** | Kontrol listesine dayalı **Technical Review** (teknik inceleme) ve otomatik statik analiz (Bandit, Ruff) |
 | **İncelenen** | LLM ile yazılan kod: `app/`, `sql/schema.sql`, `kur.py` (commit `a3e5a7f`); gereksinimler FR-01…FR-10 |
 | **İnceleyen** | Kutay Metin; kodu yazan oturumdan ayrı, kodu ilk kez gören bağımsız bir LLM inceleyicisinin yardımıyla |

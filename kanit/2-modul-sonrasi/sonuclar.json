@@ -1,0 +1,191 @@
+[
+  {
+    "test_id": "TC-01",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Sayfa başlığı: SRV-2026-0010 Açıldı; mesaj: Servis talebiniz açıldı.",
+    "kanit": [
+      "TC-01.png"
+    ],
+    "sure_sn": 0.62,
+    "zaman": "29.12.2026 13:42:21"
+  },
+  {
+    "test_id": "TC-02",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Mesaj: Marka boş bırakılamaz.; talep sayısı: 9",
+    "kanit": [
+      "TC-02.png"
+    ],
+    "sure_sn": 0.48,
+    "zaman": "29.12.2026 13:42:22"
+  },
+  {
+    "test_id": "TC-03",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Durum: Atandı; teknisyen_id: 2; atayan_gorevli_id: 1; atama zamanı: 2026-12-29 13:42:22.582416",
+    "kanit": [
+      "TC-03.png"
+    ],
+    "sure_sn": 0.39,
+    "zaman": "29.12.2026 13:42:22"
+  },
+  {
+    "test_id": "TC-04",
+    "sonuc": "PASS",
+    "gercek_sonuc": "0 TL: Tutar sıfırdan büyük olmalıdır., durum Atandı; 0,01 TL: Fiyat teklifi gönderildi., durum Teklif Verildi",
+    "kanit": [
+      "TC-04-tutar-0.png",
+      "TC-04-tutar-0.01.png"
+    ],
+    "sure_sn": 0.66,
+    "zaman": "29.12.2026 13:42:23"
+  },
+  {
+    "test_id": "TC-05",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Mesaj: Teklif kabul edilmeden onarım başlayamaz.; durum: Teklif Verildi",
+    "kanit": [
+      "TC-05.png"
+    ],
+    "sure_sn": 0.38,
+    "zaman": "29.12.2026 13:42:24"
+  },
+  {
+    "test_id": "TC-06",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Teklif: Reddedildi, talep: Kapandı (Ret), karar zamanı: 2026-12-29 13:42:24.866513; Onarım isteği: Bu işlem yalnızca \"Teklif Verildi\" durumundaki talep için yapılabilir (şu anki durum: \"Kapandı (Ret)\").",
+    "kanit": [
+      "TC-06-ret.png",
+      "TC-06-onarim-istegi.png"
+    ],
+    "sure_sn": 1.05,
+    "zaman": "29.12.2026 13:42:25"
+  },
+  {
+    "test_id": "TC-07",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Sayfa: Talep bulunamadı.; kabul isteği HTTP 404; teklif: Müşteri Bekleniyor",
+    "kanit": [
+      "TC-07.png"
+    ],
+    "sure_sn": 0.42,
+    "zaman": "29.12.2026 13:42:26"
+  },
+  {
+    "test_id": "TC-08",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Talep açma → Açıldı; Teknisyene ata → Atandı; Teklif ver → Teklif Verildi; Teklifi kabul et → Teklif Verildi; Onarımı başlat → Onarımda; Onarımı tamamla → Onarım Tamamlandı; Cihazı teslim et → Teslim Edildi",
+    "kanit": [
+      "TC-08.png"
+    ],
+    "sure_sn": 2.63,
+    "zaman": "29.12.2026 13:42:28"
+  },
+  {
+    "test_id": "TC-09",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Kayıt sayısı: 2; liste: SRV-2026-0004, SRV-2026-0005",
+    "kanit": [
+      "TC-09.png"
+    ],
+    "sure_sn": 0.36,
+    "zaman": "29.12.2026 13:42:29"
+  },
+  {
+    "test_id": "TC-10",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Kayıt sayısı: 3; liste: SRV-2026-0006, SRV-2026-0007, SRV-2026-0009",
+    "kanit": [
+      "TC-10.png"
+    ],
+    "sure_sn": 0.5,
+    "zaman": "29.12.2026 13:42:30"
+  },
+  {
+    "test_id": "TC-11",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Kayıt sayısı: 0; mesaj: Filtreye uyan kayıt yok.",
+    "kanit": [
+      "TC-11.png"
+    ],
+    "sure_sn": 0.48,
+    "zaman": "29.12.2026 13:42:30"
+  },
+  {
+    "test_id": "TC-12",
+    "sonuc": "PASS",
+    "gercek_sonuc": "Mesaj: Başlangıç tarihi bitiş tarihinden sonra olamaz.; sayfadaki liste sayısı: 0",
+    "kanit": [
+      "TC-12.png"
+    ],
+    "sure_sn": 0.33,
+    "zaman": "29.12.2026 13:42:31"
+  },
+  {
+    "test_id": "TC-13",
+    "sonuc": "PASS",
+    "gercek_sonuc": "1-once: \"Açıldı\" = 0; 2-talep-acildi: \"Açıldı\" = 1; 3-atandiktan-sonra: \"Açıldı\" = 0; 4-atandi: \"Atandı\" = 1",
+    "kanit": [
+      "TC-13-1-once.png",
+      "TC-13-2-talep-acildi.png",
+      "TC-13-3-atandiktan-sonra.png",
+      "TC-13-4-atandi.png"
+    ],
+    "sure_sn": 2.43,
+    "zaman": "29.12.2026 13:42:34"
+  },
+  {
+    "test_id": "TC-14",
+    "sonuc": "PASS",
+    "gercek_sonuc": "HTTP 403; mesaj: Bu işlem için yetkiniz yok.; menü: Talepler Yeni talep",
+    "kanit": [
+      "TC-14.png"
+    ],
+    "sure_sn": 0.23,
+    "zaman": "29.12.2026 13:42:34"
+  },
+  {
+    "test_id": "TC-15",
+    "sonuc": "PASS",
+    "gercek_sonuc": "/rapor?baslangic=2026-02-30: HTTP 400, Temizle; /rapor?durum=Bilinmeyen: HTTP 400, Temizle",
+    "kanit": [
+      "TC-15-tarih.png",
+      "TC-15-durum.png"
+    ],
+    "sure_sn": 0.33,
+    "zaman": "29.12.2026 13:42:35"
+  },
+  {
+    "test_id": "TC-16",
+    "sonuc": "FAIL",
+    "gercek_sonuc": "\"1.500\" yazıldı, kaydedilen tutar: 1.50 TL; AssertionError: assert Decimal('1.50') == Decimal('1500.00')",
+    "kanit": [
+      "TC-16.png",
+      "TC-16-HATA.png"
+    ],
+    "sure_sn": 0.43,
+    "zaman": "29.12.2026 13:42:35"
+  },
+  {
+    "test_id": "TC-17",
+    "sonuc": "FAIL",
+    "gercek_sonuc": "10000. talep: HTTP 200, SRV-2026-1000 Açıldı; AssertionError: assert 'SRV-2026-10000' in 'SRV-2026-1000 Açıldı'",
+    "kanit": [
+      "TC-17-10000.png",
+      "TC-17-HATA.png"
+    ],
+    "sure_sn": 0.37,
+    "zaman": "29.12.2026 13:42:36"
+  },
+  {
+    "test_id": "TC-18",
+    "sonuc": "FAIL",
+    "gercek_sonuc": "Yeni talep: HTTP 500; giriş: HTTP 500; talep sayısı: 9; AssertionError: assert (500 == 400)",
+    "kanit": [
+      "TC-18.png",
+      "TC-18-HATA.png"
+    ],
+    "sure_sn": 0.4,
+    "zaman": "29.12.2026 13:42:37"
+  }
+]
