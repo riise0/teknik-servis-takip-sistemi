@@ -4,18 +4,19 @@
 {% block icerik %}
 <h1>{{ {"musteri": "Servis taleplerim", "gorevli": "Bütün servis talepleri", "teknisyen": "Bana atanan talepler"}[kullanici.rol] }}</h1>
 {% if talepler %}
-<div class="kart tablo">
-<table>
-  <thead><tr><th>Talep no</th><th>Müşteri</th><th>Cihaz</th><th>Teknisyen</th><th>Açılma</th><th>Durum</th></tr></thead>
-  <tbody>
+<ul class="fisler">
   {% for t in talepler %}
-  <tr>
-    <td><a href="/talepler/{{ t.id }}">{{ t.talep_no }}</a></td><td>{{ t.musteri }}</td><td>{{ t.cihaz }}</td>
-    <td>{{ t.teknisyen or "–" }}</td><td>{{ t.acilma_zamani | zaman }}</td><td>{{ rozet(t.durum) }}</td>
-  </tr>
+  <li>
+    <div class="kocan"><a href="/talepler/{{ t.id }}">{{ t.talep_no }}</a><time>{{ t.acilma_zamani | zaman }}</time></div>
+    <div class="govde">
+      <strong>{{ t.cihaz }}</strong>
+      <span>{{ t.musteri }}{% if t.teknisyen %} · Teknisyen: {{ t.teknisyen }}{% endif %}</span>
+    </div>
+    {{ rozet(t.durum) }}
+  </li>
   {% endfor %}
-  </tbody>
-</table>
-</div>
-{% else %}<p>Kayıtlı talep yok.</p>{% endif %}
+</ul>
+{% else %}
+<p class="bos">Kayıtlı talep yok.{% if kullanici.rol == "musteri" %} <a href="/talepler/yeni">İlk talebini oluştur</a>{% endif %}</p>
+{% endif %}
 {% endblock %}

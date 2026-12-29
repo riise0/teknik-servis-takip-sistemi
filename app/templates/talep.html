@@ -1,10 +1,11 @@
 {% extends "temel.html" %}
-{% from "durum.html" import rozet %}
+{% from "durum.html" import rozet, surec %}
 {% block baslik %}{{ t.talep_no }}{% endblock %}
 {% block icerik %}
 <h1>{{ t.talep_no }} <span id="talep-durumu">{{ rozet(t.durum) }}</span></h1>
+{{ surec(t.durum) }}
 <div class="iki">
-<section class="kart">
+<section class="kart fis">
   <h2>Talep</h2>
   <dl>
     <dt>Müşteri</dt><dd>{{ t.musteri }}</dd>

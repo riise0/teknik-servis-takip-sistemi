@@ -1,3 +1,13 @@
 {% macro rozet(durum) -%}
-<span class="rozet {{ {"Açıldı": "mavi", "Atandı": "mavi", "Teklif Verildi": "sari", "Müşteri Bekleniyor": "sari", "Onarımda": "sari", "Kapandı (Ret)": "kirmizi", "Reddedildi": "kirmizi"}.get(durum, "yesil") }}">{{ durum }}</span>
+<span class="rozet {{ {"Açıldı": "acik", "Atandı": "acik", "Teklif Verildi": "bekliyor", "Müşteri Bekleniyor": "bekliyor", "Onarımda": "islemde", "Kapandı (Ret)": "ret", "Reddedildi": "ret"}.get(durum, "tamam") }}">{{ durum }}</span>
+{%- endmacro %}
+
+{# Sürecin adımlarını ve talebin bulunduğu yeri gösterir. #}
+{% macro surec(durum) -%}
+{% set adimlar = ["Açıldı", "Atandı", "Teklif Verildi", "Kapandı (Ret)"] if durum == "Kapandı (Ret)" else ["Açıldı", "Atandı", "Teklif Verildi", "Onarımda", "Onarım Tamamlandı", "Teslim Edildi"] %}
+{% set yer = adimlar.index(durum) %}
+<ol class="surec{% if durum == 'Kapandı (Ret)' %} kapandi{% endif %}" aria-label="Süreç">
+  {% for a in adimlar %}<li class="{{ 'gecti' if loop.index0 < yer else 'simdi' if loop.index0 == yer else '' }}"{% if loop.index0 == yer %} aria-current="step"{% endif %}>{{ a }}</li>
+  {% endfor %}
+</ol>
 {%- endmacro %}
